@@ -13,5 +13,9 @@ window.QUIZ_DONNEES["chiropteres-repartition"] = [
   {"id": "murin-d-escalera", "nom": "Murin d’Escalera", "groupe": "Murin", "image": "media/chiropteres/repartition/eff333ef3e.png"},
   {"id": "murin-de-bechstein", "nom": "Murin de Bechstein", "groupe": "Murin", "image": "media/chiropteres/repartition/08988b9961.png"},
   {"id": "murin-de-brandt", "nom": "Murin de Brandt", "groupe": "Murin", "image": "media/chiropteres/repartition/e434284822.png"},
-  {"id": "murin-de-capaccini", "nom": "Murin de Capaccini", "groupe": "Murin", "image": "media/chiropteres/repartition/9cdc64013a.png"}
+  {"id": "murin-de-capaccini", "nom": "Murin de Capaccini", "groupe": "Murin", "image": "media/chiropteres/repartition/9cdc64013a.png"},
+  {"id": "murin-de-corse", "nom": "Murin de Corse", "groupe": "Murin", "image": "media/chiropteres/repartition/d0d1854105.png"},
+  {"id": "murin-des-marais", "nom": "Murin des marais", "groupe": "Murin", "image": "media/chiropteres/repartition/63cac9f499.png"},
+  {"id": "murin-du-maghreb", "nom": "Murin du Maghreb", "groupe": "Murin", "image": "media/chiropteres/repartition/d30190da54.png"},
+  {"id": "noctule-commune", "nom": "Noctule commune", "groupe": "Noctule", "image": "media/chiropteres/repartition/c35cfcc88c.png"}
 ];

@@ -1,11 +1,11 @@
 """Prépare les sons du quiz « Cris oiseaux ».
 
-Lit les MP3 de sources/ (format « NN Nom de l'oiseau.mp3 »), corrige les noms,
+Lit les MP3 de « sources audio oiseaux/ » (format « NN Nom de l'oiseau.mp3 »), corrige les noms,
 copie les fichiers dans media/oiseaux/chants/ avec des noms sans accent ni espace,
 puis écrit la liste des espèces dans data/oiseaux-chants.js.
 
-Chaque sous-dossier de sources/ devient une section de l'écran de sélection
-(nom du dossier) ; les MP3 posés directement dans sources/ vont dans la
+Chaque sous-dossier de « sources audio oiseaux/ » devient une section de l'écran de sélection
+(nom du dossier) ; les MP3 posés directement dans ce dossier vont dans la
 section « categorie_racine » de corrections-noms.json.
 
 Utilisation (depuis la racine du projet) :
@@ -18,17 +18,14 @@ import shutil
 import sys
 from pathlib import Path
 
-from outils_texte import cle_tri, ecrire_donnees, nfc, slugifier
+from outils_texte import cle_tri, ecrire_donnees, groupe_de, nfc, slugifier
 
 RACINE = Path(__file__).resolve().parent.parent
-DOSSIER_SOURCES = RACINE / "sources"
+DOSSIER_SOURCES = RACINE / "sources audio oiseaux"
 DOSSIER_MEDIA = RACINE / "media" / "oiseaux" / "chants"
 FICHIER_DONNEES = RACINE / "data" / "oiseaux-chants.js"
 FICHIER_CORRECTIONS = Path(__file__).resolve().parent / "corrections-noms.json"
 CLE_DONNEES = "oiseaux-chants"
-
-# Mots ignorés pour former le groupe : « Grand Tétras » est rangé avec les « Tétras ».
-MOTS_IGNORES_GROUPE = {"grand", "grande", "petit", "petite"}
 
 
 def nom_brut(fichier):
@@ -44,15 +41,6 @@ def nom_affiche(brut, corrections):
         nom = nom.replace("_", " ")
     nom = re.sub(r"\s+", " ", nom).strip()
     return nom.replace("'", "’")
-
-
-def groupe_de(nom):
-    mots = nom.split(" ")
-    if len(mots) > 1 and mots[0].lower() in MOTS_IGNORES_GROUPE:
-        mot = mots[1]
-    else:
-        mot = mots[0]
-    return mot[:1].upper() + mot[1:]
 
 
 def nom_categorie(dossier, reglages):
@@ -136,7 +124,7 @@ def main():
     )
 
     nb_sons = sum(len(e["sons"]) for e in liste)
-    print(f"{len(fichiers)} fichiers MP3 trouvés dans sources/")
+    print(f"{len(fichiers)} fichiers MP3 trouvés dans {DOSSIER_SOURCES.name}/")
     print(f"{nb_sons} sons retenus pour {len(liste)} espèces ({nb_copies} copiés, {len(obsoletes)} obsolètes supprimés)")
     for categorie in dict.fromkeys(e["categorie"] for e in liste):
         print(f"  section « {categorie} » : {sum(e['categorie'] == categorie for e in liste)} espèces")

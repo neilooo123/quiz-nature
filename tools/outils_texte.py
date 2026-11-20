@@ -20,6 +20,17 @@ def cle_tri(texte):
     return slugifier(texte).replace("-", " ")
 
 
+# Mots ignorés pour former le groupe : « Grand Tétras » est rangé avec les « Tétras ».
+MOTS_IGNORES_GROUPE = {"grand", "grande", "petit", "petite"}
+
+
+def groupe_de(nom):
+    """Premier mot du nom (« Murin » pour « Murin de Natterer » et « Grand murin »)."""
+    mots = nom.split(" ")
+    mot = mots[1] if len(mots) > 1 and mots[0].lower() in MOTS_IGNORES_GROUPE else mots[0]
+    return mot[:1].upper() + mot[1:]
+
+
 def ecrire_donnees(fichier, cle, elements, script):
     """Écrit window.QUIZ_DONNEES[cle] = [...] avec un élément par ligne."""
     lignes = [json.dumps(e, ensure_ascii=False) for e in elements]

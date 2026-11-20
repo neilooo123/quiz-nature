@@ -13,6 +13,21 @@
 //                    ou en l'écrivant (« modes » proposés avant de commencer).
 //   "image-qcm"    : on regarde une image (carte de répartition…) et on choisit
 //                    le nom parmi 4 propositions.
+//   "fiche"        : on lit le nom d'une espèce (champs « afficher ») et on retrouve un
+//                    autre champ de sa fiche (« champ » : nom latin, famille…).
+//                    « plage » : la réponse est une plage de nombres (« 240 à 290 »), en
+//                    « unite » ; les mauvaises propositions en sont assez différentes.
+//                    « italique » : réponses en italique (noms latins).
+//                    « questionInitiale » : question posée en premier à chaque partie, où
+//                    l'on écrit une à une toutes les valeurs différentes du champ.
+//
+// « modes » : types de questions proposés avant de commencer. « type » vaut "qcm" ou
+// "saisie" (par défaut, l'id du mode) ; « choix » : nombre de propositions (4 par
+// défaut) ; « marge » : écart toléré sur une plage écrite.
+
+const LIBELLES_CHAUVES_SOURIS = { singulier: "chauve-souris", pluriel: "chauves-souris", feminin: true };
+const SOURCE_FICHES_CHIROS =
+  "Source des données : site du Conservatoire d’espaces naturels, Plan national d’actions Chiroptères.";
 
 window.CATALOGUE = [
   {
@@ -91,11 +106,73 @@ window.CATALOGUE = [
             source:
               "Source des cartes : site web des CEN (Conservatoires d’espaces naturels), PNAC (Plan national d’actions Chiroptères).",
             libelles: {
-              singulier: "chauve-souris",
-              pluriel: "chauves-souris",
-              feminin: true,
+              ...LIBELLES_CHAUVES_SOURIS,
               question: "Quelle chauve-souris a cette répartition ?",
               image: "Carte de répartition en France de l’espèce à trouver",
+            },
+          },
+          {
+            id: "chiropteres-latin",
+            nom: "Noms latins",
+            description: "Lis le nom français et retrouve le nom latin.",
+            type: "fiche",
+            donnees: "chiropteres-fiches",
+            champ: "latin",
+            italique: true,
+            icone: "langues",
+            source: SOURCE_FICHES_CHIROS,
+            modes: [
+              { id: "qcm", nom: "4 propositions" },
+              { id: "saisie", nom: "Écrire le nom latin" },
+            ],
+            libelles: {
+              ...LIBELLES_CHAUVES_SOURIS,
+              question: "Quel est le nom latin de cette chauve-souris ?",
+              saisie: "Écris le nom latin…",
+            },
+          },
+          {
+            id: "chiropteres-familles",
+            nom: "Familles",
+            description: "Cite les 4 familles, puis retrouve la famille de chaque chauve-souris.",
+            type: "fiche",
+            mode: "qcm",
+            donnees: "chiropteres-fiches",
+            champ: "famille",
+            icone: "arborescence",
+            source: SOURCE_FICHES_CHIROS,
+            questionInitiale: {
+              texte: "Quelles sont les 4 familles de chiroptères en France métropolitaine ?",
+              saisie: "Écris le nom d’une famille…",
+              pluriel: "familles",
+            },
+            libelles: {
+              ...LIBELLES_CHAUVES_SOURIS,
+              question: "À quelle famille appartient cette chauve-souris ?",
+            },
+          },
+          {
+            id: "chiropteres-envergure",
+            nom: "Envergure",
+            description: "Retrouve l’envergure de chaque chauve-souris.",
+            type: "fiche",
+            donnees: "chiropteres-fiches",
+            champ: "envergure",
+            afficher: ["nom", "latin"],
+            plage: true,
+            unite: "mm",
+            icone: "regle",
+            source: SOURCE_FICHES_CHIROS,
+            modes: [
+              { id: "qcm", nom: "4 propositions" },
+              { id: "qcm-2", nom: "2 propositions", type: "qcm", choix: 2 },
+              { id: "saisie-marge", nom: "Écrire (± 5 cm)", type: "saisie", marge: 50 },
+              { id: "saisie", nom: "Écrire (exact)" },
+            ],
+            libelles: {
+              ...LIBELLES_CHAUVES_SOURIS,
+              question: "Quelle est l’envergure de cette chauve-souris ?",
+              saisie: "Par ex. 240 à 290 (en mm)",
             },
           },
         ],

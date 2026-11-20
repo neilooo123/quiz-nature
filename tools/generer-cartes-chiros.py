@@ -19,7 +19,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from outils_texte import cle_tri, ecrire_donnees, nfc, slugifier
+from outils_texte import cle_tri, ecrire_donnees, groupe_de, nfc, slugifier
 
 RACINE = Path(__file__).resolve().parent.parent
 DOSSIER_SOURCES = RACINE / "sources chiroptère" / "Chiroptère répartition"
@@ -35,13 +35,6 @@ CORRECTIONS = {
 }
 
 FOND = (254, 242, 232)  # beige du cadre des cartes
-MOTS_IGNORES_GROUPE = {"grand", "grande", "petit", "petite"}
-
-
-def groupe_de(nom):
-    mots = nom.split(" ")
-    mot = mots[1] if len(mots) > 1 and mots[0].lower() in MOTS_IGNORES_GROUPE else mots[0]
-    return mot[:1].upper() + mot[1:]
 
 
 def recadrer(image):

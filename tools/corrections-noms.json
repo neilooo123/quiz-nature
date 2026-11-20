@@ -1,5 +1,5 @@
 {
-  "_aide": "corrections : clé = nom du fichier sans le numéro ni « .mp3 », valeur = nom affiché. ignorer : fichiers non utilisés. categories : nom de dossier -> nom de section ; categorie_racine : section des MP3 posés directement dans sources/.",
+  "_aide": "corrections : clé = nom du fichier sans le numéro ni « .mp3 », valeur = nom affiché. ignorer : fichiers non utilisés. categories : nom de dossier -> nom de section ; categorie_racine : section des MP3 posés directement dans « sources audio oiseaux/ ».",
   "categorie_racine": "Passereaux et autres",
   "categories": {
     "Oiseaux d'eau - Limicoles": "Oiseaux d'eau et limicoles",

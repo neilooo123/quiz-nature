@@ -792,6 +792,84 @@ input[type="checkbox"]:indeterminate::before {
   line-height: 1.6;
 }
 
+/* Quiz de fiches : nom de l'espèce (et nom latin) */
+.fiche {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 20px 18px;
+  border-radius: var(--rayon);
+  background: var(--discret);
+  text-align: center;
+}
+
+.fiche-nom {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.fiche-latin {
+  color: var(--texte-discret);
+  font-size: 16px;
+  font-style: italic;
+}
+
+/* Question d'ouverture : réponses écrites une à une */
+.saisie-ligne {
+  display: flex;
+  gap: 8px;
+}
+
+.saisie-ligne .bouton {
+  flex: none;
+  height: 44px;
+}
+
+.liste-aide {
+  min-height: 1.5em;
+  margin: 6px 0 0;
+  color: var(--texte-discret);
+  font-size: 14px;
+}
+
+.liste-compte {
+  margin: 8px 0 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.liste-trouvees {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 4px;
+  padding: 0;
+  list-style: none;
+}
+
+.liste-element {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid;
+  border-radius: var(--rayon);
+  font-weight: 500;
+}
+
+.liste-element--juste {
+  border-color: var(--succes);
+  background: var(--succes-fond);
+  color: var(--succes);
+}
+
+.liste-element--manquante {
+  border-color: var(--erreur);
+  background: var(--erreur-fond);
+  color: var(--erreur);
+}
+
 .choix {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

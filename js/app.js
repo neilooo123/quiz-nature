@@ -461,6 +461,13 @@
 
   // ---------- Écran 4 : jeu ----------
 
+  // Une réponse telle qu'affichée : avec l'unité pour une plage (« 240 à 290 mm »),
+  // en italique pour un nom latin.
+  function htmlReponse(quiz, valeur) {
+    const texte = echapper(quiz.unite ? `${valeur} ${quiz.unite}` : valeur);
+    return quiz.italique ? `<i>${texte}</i>` : texte;
+  }
+
   function creerLecteur(src) {
     const audio = new Audio(src);
     audio.preload = "auto";
@@ -531,7 +538,7 @@
     );
     const carte = ecran.querySelector("[data-carte]");
     const options = session.especes
-      .map((e) => ({ valeur: e.id, libelle: e.nom }))
+      .map((e) => ({ valeur: e.nom, libelle: e.nom }))
       .sort((a, b) => normaliser(a.libelle).localeCompare(normaliser(b.libelle)));
     let lecteur = null;
     let combobox = null;
@@ -553,15 +560,16 @@
       const question = session.courante;
       ecran.querySelector("[data-numero]").textContent = `Question ${question.numero}`;
       majScore();
-      if (quiz.type === "vocabulaire") afficherDefinition(question);
+      if (question.liste) afficherListe(question);
       else if (quiz.type === "image-qcm") afficherImage(question);
-      else afficherSon(question);
+      else if (quiz.type === "audio-saisie") afficherSon(question);
+      else afficherTexte(question);
     }
 
     function htmlChoix(question) {
       return `<div class="choix" role="group" aria-label="Propositions">
         ${question.choix
-          .map((c) => `<button type="button" class="choix-bouton" data-choix="${c.id}">${echapper(c.nom)}</button>`)
+          .map((c) => `<button type="button" class="choix-bouton" data-choix="${echapper(c)}">${htmlReponse(quiz, c)}</button>`)
           .join("")}
       </div>`;
     }
@@ -616,12 +624,18 @@
       combobox.focus();
     }
 
-    // Quiz de vocabulaire : on lit la définition, puis 4 propositions ou le mot à écrire.
-    function afficherDefinition(question) {
+    // Quiz de vocabulaire ou de fiches : on lit une définition ou un nom d'espèce,
+    // puis on choisit parmi des propositions ou on écrit la réponse.
+    function afficherTexte(question) {
       const qcm = question.mode === "qcm";
+      const enonce = question.espece.definition
+        ? `<blockquote class="definition">${echapper(question.espece.definition)}</blockquote>`
+        : `<div class="fiche">${(quiz.afficher || ["nom"])
+            .map((champ) => `<span class="fiche-${champ}">${echapper(question.espece[champ])}</span>`)
+            .join("")}</div>`;
       carte.innerHTML = `
         <h1 tabindex="-1">${echapper(L.question)}</h1>
-        <blockquote class="definition">${echapper(question.espece.definition)}</blockquote>
+        ${enonce}
         <div class="zone-reponse">
           ${
             qcm
@@ -651,22 +665,103 @@
       saisie.focus();
     }
 
+    // Question d'ouverture (ex. les 4 familles) : on écrit les réponses une à une ; chaque
+    // bonne réponse s'ajoute à la liste sous le champ.
+    function afficherListe(question) {
+      const Q = quiz.questionInitiale;
+      carte.innerHTML = `
+        <h1 tabindex="-1">${echapper(question.texte)}</h1>
+        <div class="zone-reponse">
+          <label class="etiquette" for="saisie-liste">Ta réponse</label>
+          <div class="saisie-ligne">
+            <input type="text" class="champ-texte" id="saisie-liste" data-saisie-liste placeholder="${echapper(Q.saisie)}"
+              autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+            <button type="button" class="bouton" data-action="proposer" disabled>Valider</button>
+          </div>
+          <p class="liste-aide" data-aide-liste aria-live="polite"></p>
+          <p class="liste-compte" data-compte-liste></p>
+          <ul class="liste-trouvees" data-trouvees></ul>
+          <div data-retour aria-live="polite"></div>
+          <div class="actions" data-actions>
+            <button type="button" class="bouton bouton--contour" data-action="je-ne-sais-pas">Je ne sais pas</button>
+          </div>
+        </div>`;
+      majListe(question);
+      const saisie = carte.querySelector("[data-saisie-liste]");
+      saisie.addEventListener("input", () => {
+        saisie.classList.remove("champ-texte--juste", "champ-texte--faux");
+        carte.querySelector('[data-action="proposer"]').disabled = !saisie.value.trim();
+        carte.querySelector("[data-aide-liste]").textContent = "";
+      });
+      saisie.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter") return;
+        e.preventDefault(); // voir afficherTexte : Entrée ne doit pas passer à la question suivante
+        proposerListe();
+      });
+      saisie.focus();
+    }
+
+    // Réponses trouvées (vertes) ; une fois la question finie, les manquantes (rouges) à la suite.
+    function majListe(question) {
+      const fini = question.correcte !== null;
+      const manquantes = fini ? question.attendues.filter((a) => !question.trouvees.includes(a)) : [];
+      const element = (texte, juste) =>
+        `<li class="liste-element liste-element--${juste ? "juste" : "manquante"}">${icone(juste ? "cercleCoche" : "cercleCroix")}<span>${echapper(texte)}</span></li>`;
+      carte.querySelector("[data-trouvees]").innerHTML =
+        question.trouvees.map((t) => element(t, true)).join("") + manquantes.map((t) => element(t, false)).join("");
+      carte.querySelector("[data-compte-liste]").textContent =
+        `${question.trouvees.length} / ${question.attendues.length} ${quiz.questionInitiale.pluriel} trouvées`;
+    }
+
+    function proposerListe() {
+      const saisie = carte.querySelector("[data-saisie-liste]");
+      if (!saisie || saisie.readOnly || !saisie.value.trim()) return;
+      const { trouvee, deja } = session.proposer(saisie.value);
+      saisie.classList.remove("champ-texte--juste", "champ-texte--faux");
+      saisie.classList.add(trouvee ? "champ-texte--juste" : "champ-texte--faux");
+      carte.querySelector("[data-aide-liste]").textContent = !trouvee
+        ? "Raté, essaie encore."
+        : deja
+          ? `${trouvee} est déjà dans ta liste.`
+          : `${trouvee} : bonne réponse !`;
+      saisie.select(); // la prochaine réponse remplace celle-ci
+      majListe(session.courante);
+      if (session.courante.correcte) terminerListe(session.courante);
+    }
+
+    function terminerListe(question) {
+      const Q = quiz.questionInitiale;
+      const saisie = carte.querySelector("[data-saisie-liste]");
+      saisie.readOnly = true;
+      carte.querySelector('[data-action="proposer"]').disabled = true;
+      majListe(question);
+      carte.querySelector("[data-aide-liste]").textContent = "";
+      carte.querySelector("[data-retour]").innerHTML = question.correcte
+        ? `<div class="alerte alerte--succes">${icone("cercleCoche")}<div><strong>Bravo !</strong>Tu as trouvé les ${question.attendues.length} ${Q.pluriel}.</div></div>`
+        : `<div class="alerte alerte--erreur">${icone("cercleCroix")}<div><strong>Voici les ${question.attendues.length} ${Q.pluriel}.</strong>En rouge, celles qu’il te manquait.</div></div>`;
+      carte.querySelector("[data-actions]").innerHTML =
+        `<button type="button" class="bouton bouton--grand" data-action="suivant">Question suivante ${icone("flecheDroite")}</button>`;
+      carte.querySelector('[data-action="suivant"]').focus();
+      majScore();
+    }
+
     function afficherRetour(question) {
-      const nom = `<b>${echapper(question.espece.nom)}</b>`;
-      // Accepté malgré une faute de frappe ou un accent oublié (les majuscules ne comptent pas).
-      const fauteOrthographe =
-        question.correcte &&
-        question.reponseTexte &&
-        question.reponseTexte.toLowerCase() !== question.espece.nom.toLowerCase();
+      const nom = `<b>${htmlReponse(quiz, question.attendu)}</b>`;
+      // Accepté malgré une faute de frappe ou un accent oublié (les majuscules ne comptent pas),
+      // ou, pour une plage, grâce à la marge (les plages sont en mm).
+      const precision =
+        question.correcte && question.exacte === false
+          ? question.marge
+            ? ` (accepté grâce à la marge de ± ${question.marge / 10} cm)`
+            : " (vérifie l’orthographe)"
+          : "";
       const infos = [
         question.espece.groupes ? `Thème : ${question.espece.groupes.map(echapper).join(", ")}` : "",
         question.espece.source ? `Source : ${echapper(question.espece.source)}` : "",
       ].filter(Boolean);
       const meta = infos.length ? `<small class="alerte-meta">${infos.join(" · ")}</small>` : "";
       carte.querySelector("[data-retour]").innerHTML = question.correcte
-        ? `<div class="alerte alerte--succes">${icone("cercleCoche")}<div><strong>Bonne réponse !</strong>C’est bien : ${nom}${
-            fauteOrthographe ? " (vérifie l’orthographe)" : ""
-          }${meta}</div></div>`
+        ? `<div class="alerte alerte--succes">${icone("cercleCoche")}<div><strong>Bonne réponse !</strong>C’est bien : ${nom}${precision}${meta}</div></div>`
         : `<div class="alerte alerte--erreur">${icone("cercleCroix")}<div><strong>Raté !</strong>C’était : ${nom}${meta}</div></div>`;
       carte.querySelector("[data-actions]").innerHTML =
         `<button type="button" class="bouton bouton--grand" data-action="suivant">Question suivante ${icone("flecheDroite")}</button>`;
@@ -682,12 +777,12 @@
       afficherRetour(question);
     }
 
-    function choisir(id) {
-      const question = session.repondre(id);
+    function choisir(valeur) {
+      const question = session.repondre(valeur);
       carte.querySelectorAll("[data-choix]").forEach((bouton) => {
         bouton.disabled = true;
-        if (bouton.dataset.choix === question.espece.id) bouton.classList.add("choix-bouton--juste");
-        else if (bouton.dataset.choix === id) bouton.classList.add("choix-bouton--faux");
+        if (bouton.dataset.choix === question.attendu) bouton.classList.add("choix-bouton--juste");
+        else if (bouton.dataset.choix === valeur) bouton.classList.add("choix-bouton--faux");
       });
       afficherRetour(question);
     }
@@ -707,6 +802,8 @@
       const action = e.target.closest("[data-action]")?.dataset.action;
       if (action === "valider") valider();
       if (action === "valider-saisie") validerSaisie();
+      if (action === "proposer") proposerListe();
+      if (action === "je-ne-sais-pas") terminerListe(session.abandonner());
       if (action === "suivant") afficherQuestion();
       if (action === "fin") {
         session.terminer();
@@ -731,22 +828,35 @@
     const pourcentage = total ? Math.round((score / total) * 100) : 0;
     const nbEspeces = session.especes.length;
 
-    const lignes = session.questions.map(
-      (q) => `
+    // Bonne réponse en gras, avec en petit l'énoncé : définition, nom de l'espèce ou question d'ouverture.
+    function bonneReponse(q) {
+      if (q.liste) return [q.attendues.map(echapper).join(", "), q.texte];
+      if (quiz.champ) return [htmlReponse(quiz, q.attendu), q.espece.nom];
+      return [echapper(q.espece.nom), q.espece.definition];
+    }
+
+    function taReponse(q) {
+      if (q.liste) return echapper([q.trouvees.join(", "), q.abandon ? "Je ne sais pas" : ""].filter(Boolean).join(" · ") || "—");
+      return q.reponse !== null ? htmlReponse(quiz, q.reponse) : echapper(q.reponseTexte || "—");
+    }
+
+    const lignes = session.questions.map((q) => {
+      const [bonne, enonce] = bonneReponse(q);
+      return `
       <li class="recap-ligne${q.correcte ? " recap-ligne--juste" : ""}">
         <span class="recap-numero">${q.numero}</span>
         ${
           q.son
             ? `<button type="button" class="bouton bouton--contour bouton--icone" data-son="${echapper(q.son)}" aria-label="Réécouter le son de la question ${q.numero}">${icone("lecture", "icone--plein")}</button>`
-            : q.espece.image
+            : q.espece && q.espece.image
               ? `<a href="${echapper(q.espece.image)}" target="_blank" rel="noopener"><img class="recap-vignette" src="${echapper(q.espece.image)}" alt="Image de la question ${q.numero}"></a>`
               : "<span></span>"
         }
-        <span>${echapper(q.espece.nom)}${q.espece.definition ? `<small class="recap-definition">${echapper(q.espece.definition)}</small>` : ""}</span>
-        <span${q.correcte ? "" : ' class="recap-reponse--fausse"'}>${echapper(q.reponse ? q.reponse.nom : q.reponseTexte || "—")}</span>
+        <span>${bonne}${enonce ? `<small class="recap-definition">${echapper(enonce)}</small>` : ""}</span>
+        <span${q.correcte ? "" : ' class="recap-reponse--fausse"'}>${taReponse(q)}</span>
         <span class="recap-icone recap-icone--${q.correcte ? "juste" : "fausse"}" role="img" aria-label="${q.correcte ? "Juste" : "Faux"}">${icone(q.correcte ? "cercleCoche" : "cercleCroix")}</span>
-      </li>`
-    );
+      </li>`;
+    });
 
     const ecran = afficher(`
       ${enteteDePage("Résumé du quiz", `${quiz.nom} · ${nbEspeces} ${quiz.libelles.pluriel} ${accord(quiz, "sélectionnés", "sélectionnées")}`)}

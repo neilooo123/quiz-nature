@@ -8,9 +8,9 @@ sans installation ni outil de compilation. Elle est hébergée sur GitHub Pages.
 ## Parcours
 
 1. Choisir un taxon (Ornithologie, Mammifères, Lépidoptères).
-2. Choisir un quiz (pour l'instant : **Cris oiseaux**).
-3. Cocher les espèces sur lesquelles portera le quiz.
-4. Écouter le son, choisir le nom dans la liste, valider : vert si c'est juste, rouge sinon.
+2. Choisir un quiz (Cris oiseaux, Vocabulaire nature, chiroptères : répartition, noms latins, familles, envergure).
+3. Cocher les espèces sur lesquelles portera le quiz (et le type de questions, s'il y en a plusieurs).
+4. Répondre (liste, propositions ou réponse à écrire) : vert si c'est juste, rouge sinon.
 5. « Mettre fin au quiz » affiche le résumé des questions et le score.
 
 ## Tester sur son ordinateur
@@ -25,10 +25,10 @@ puis ouvrir http://localhost:8000.
 
 ## Ajouter ou modifier des chants d'oiseaux
 
-1. Déposer les MP3 dans `sources/` (nom de fichier : `NN Nom de l'oiseau.mp3`, par ex. `12 Fauvette des jardins.mp3`).
-   Chaque sous-dossier de `sources/` devient une section de l'écran de sélection (ex. « Oiseaux d'eau et limicoles ») ;
-   les MP3 posés directement dans `sources/` vont dans « Passereaux et autres ».
-   Le dossier `sources/` n'est pas envoyé sur GitHub.
+1. Déposer les MP3 dans `sources audio oiseaux/` (nom de fichier : `NN Nom de l'oiseau.mp3`, par ex. `12 Fauvette des jardins.mp3`).
+   Chaque sous-dossier de `sources audio oiseaux/` devient une section de l'écran de sélection (ex. « Oiseaux d'eau et limicoles ») ;
+   les MP3 posés directement dans ce dossier vont dans « Passereaux et autres ».
+   Ce dossier n'est pas envoyé sur GitHub.
 2. Si besoin, corriger un nom, ignorer un fichier ou renommer une section dans `tools/corrections-noms.json`.
 3. Lancer le script, qui copie les sons dans `media/` et met à jour `data/oiseaux-chants.js` :
 
@@ -72,6 +72,18 @@ puis ouvrir http://localhost:8000.
    `media/chiropteres/repartition/` et met à jour `data/chiropteres-repartition.js`.
 3. Publier comme pour les chants.
 
+## Modifier les fiches des chiroptères (noms latins, familles, envergures)
+
+1. Modifier le tableau `sources chiroptère/Leschirosformes.ods` (une ligne par espèce). Le script lit les
+   colonnes « Nom Vernaculaire », « Nom latin », « Famille » et « Taille Envergure(mm) ».
+2. Lancer le script, qui corrige l'orthographe connue (dans le script) et met à jour `data/chiropteres-fiches.js` :
+
+   ```bash
+   python tools/generer-fiches-chiros.py
+   ```
+
+3. Publier comme pour les chants.
+
 ## Ajouter un quiz
 
 - Décrire le quiz dans `js/catalogue.js` (taxon, nom, type, fichier de données).
@@ -90,4 +102,5 @@ puis ouvrir http://localhost:8000.
 | `js/outils.js` | Fonctions partagées (icônes, recherche sans accents…) |
 | `tools/generer-chants.py` | Préparation des sons et des données |
 | `tools/generer-cartes-chiros.py` | Recadrage des cartes de répartition des chiroptères |
+| `tools/generer-fiches-chiros.py` | Fiches des chiroptères (`Leschirosformes.ods` → `data/chiropteres-fiches.js`) |
 | `tools/generer-vocabulaire.py` | Préparation du vocabulaire (`data/vocabulaire.tsv` → `data/vocabulaire.js`) |
