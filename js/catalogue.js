@@ -43,7 +43,7 @@ window.CATALOGUE = [
         type: "audio-saisie",
         donnees: "oiseaux-chants",
         icone: "casque",
-        source: "Données récupérées par des élèves de la licence EDEN",
+        source: "Données récupérées par des élèves de la licence EDEN.",
         libelles: {
           singulier: "oiseau",
           pluriel: "oiseaux",

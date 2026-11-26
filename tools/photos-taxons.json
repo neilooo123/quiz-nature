@@ -1,0 +1,3037 @@
+{
+  "accenteur-alpin": {
+    "nom": "Accenteur alpin",
+    "taxon": 13996,
+    "nom_inat": "Prunella collaris",
+    "nom_fr_inat": "Accenteur alpin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "accenteur-mouchet": {
+    "nom": "Accenteur mouchet",
+    "taxon": 13988,
+    "nom_inat": "Prunella modularis",
+    "nom_fr_inat": "Accenteur mouchet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "agrobate-roux": {
+    "nom": "Agrobate roux",
+    "taxon": 145026,
+    "nom_inat": "Cercotrichas galactotes",
+    "nom_fr_inat": "Agrobate roux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-calandre": {
+    "nom": "Alouette calandre",
+    "taxon": 7367,
+    "nom_inat": "Melanocorypha calandra",
+    "nom_fr_inat": "Alouette calandre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-calandrelle": {
+    "nom": "Alouette calandrelle",
+    "taxon": 578093,
+    "nom_inat": "Calandrella brachydactyla",
+    "nom_fr_inat": "Alouette calandrelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-des-champs": {
+    "nom": "Alouette des champs",
+    "taxon": 7347,
+    "nom_inat": "Alauda arvensis",
+    "nom_fr_inat": "Alouette des champs",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-haussecol": {
+    "nom": "Alouette haussecol",
+    "taxon": 7294,
+    "nom_inat": "Eremophila alpestris",
+    "nom_fr_inat": "Alouette hausse-col",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-lulu": {
+    "nom": "Alouette lulu",
+    "taxon": 7363,
+    "nom_inat": "Lullula arborea",
+    "nom_fr_inat": "Alouette lulu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "alouette-pispolette": {
+    "nom": "Alouette pispolette",
+    "taxon": 546379,
+    "nom_inat": "Alaudala rufescens",
+    "nom_fr_inat": "Alouette pispolette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bec-croise-bifascie": {
+    "nom": "Bec-croisé bifascié",
+    "taxon": 10423,
+    "nom_inat": "Loxia leucoptera",
+    "nom_fr_inat": "Bec-croisé bifascié",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bec-croise-des-sapins": {
+    "nom": "Bec-croisé des sapins",
+    "taxon": 10411,
+    "nom_inat": "Loxia curvirostra",
+    "nom_fr_inat": "bec-croisé des sapins",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bec-croise-perroquet": {
+    "nom": "Bec-croisé perroquet",
+    "taxon": 10420,
+    "nom_inat": "Loxia pytyopsittacus",
+    "nom_fr_inat": "Bec-croisé perroquet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bergeronnette-des-ruisseaux": {
+    "nom": "Bergeronnette des ruisseaux",
+    "taxon": 13688,
+    "nom_inat": "Motacilla cinerea",
+    "nom_fr_inat": "Bergeronnette des ruisseaux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bergeronnette-grise": {
+    "nom": "Bergeronnette grise",
+    "taxon": 13695,
+    "nom_inat": "Motacilla alba",
+    "nom_fr_inat": "Bergeronnette grise",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bergeronnette-printaniere": {
+    "nom": "Bergeronnette printanière",
+    "taxon": 204545,
+    "nom_inat": "Motacilla flava",
+    "nom_fr_inat": "Bergeronnette printanière",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bouscarle-de-cetti": {
+    "nom": "Bouscarle de Cetti",
+    "taxon": 116858,
+    "nom_inat": "Cettia cetti",
+    "nom_fr_inat": "Bouscarle de Cetti",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bouvreuil-pivoine": {
+    "nom": "Bouvreuil pivoine",
+    "taxon": 9462,
+    "nom_inat": "Pyrrhula pyrrhula",
+    "nom_fr_inat": "Bouvreuil pivoine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-aureole": {
+    "nom": "Bruant auréolé",
+    "taxon": 1720533,
+    "nom_inat": "Schoeniclus aureolus",
+    "nom_fr_inat": "Bruant auréole",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-cendre": {
+    "nom": "Bruant cendré",
+    "taxon": 9217,
+    "nom_inat": "Emberiza cineracea",
+    "nom_fr_inat": "Bruant cendré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-cendrillard": {
+    "nom": "Bruant cendrillard",
+    "taxon": 9211,
+    "nom_inat": "Emberiza caesia",
+    "nom_fr_inat": "Bruant cendrillard",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-des-neiges": {
+    "nom": "Bruant des neiges",
+    "taxon": 117059,
+    "nom_inat": "Plectrophenax nivalis",
+    "nom_fr_inat": "Plectrophane des neiges",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-des-roseaux": {
+    "nom": "Bruant des roseaux",
+    "taxon": 1720562,
+    "nom_inat": "Schoeniclus schoeniclus",
+    "nom_fr_inat": "Bruant des roseaux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-fou": {
+    "nom": "Bruant fou",
+    "taxon": 9193,
+    "nom_inat": "Emberiza cia",
+    "nom_fr_inat": "Bruant fou",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-jaune": {
+    "nom": "Bruant jaune",
+    "taxon": 9195,
+    "nom_inat": "Emberiza citrinella",
+    "nom_fr_inat": "Bruant jaune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-lapon": {
+    "nom": "Bruant lapon",
+    "taxon": 116840,
+    "nom_inat": "Calcarius lapponicus",
+    "nom_fr_inat": "Plectrophane lapon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-melanocephale": {
+    "nom": "Bruant mélanocéphale",
+    "taxon": 1720219,
+    "nom_inat": "Melophus melanocephalus",
+    "nom_fr_inat": "Bruant mélanocéphale",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-nain": {
+    "nom": "Bruant nain",
+    "taxon": 1720550,
+    "nom_inat": "Schoeniclus pusillus",
+    "nom_fr_inat": "Bruant nain",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-ortolan": {
+    "nom": "Bruant ortolan",
+    "taxon": 9196,
+    "nom_inat": "Emberiza hortulana",
+    "nom_fr_inat": "Bruant ortolan",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-proyer": {
+    "nom": "Bruant proyer",
+    "taxon": 145291,
+    "nom_inat": "Emberiza calandra",
+    "nom_fr_inat": "Bruant proyer",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-rustique": {
+    "nom": "Bruant rustique",
+    "taxon": 1081583,
+    "nom_inat": "Schoeniclus rusticus",
+    "nom_fr_inat": "Bruant rustique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bruant-zizi": {
+    "nom": "Bruant zizi",
+    "taxon": 9192,
+    "nom_inat": "Emberiza cirlus",
+    "nom_fr_inat": "Bruant zizi",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "caille-des-bles": {
+    "nom": "Caille des blés",
+    "taxon": 804,
+    "nom_inat": "Coturnix coturnix",
+    "nom_fr_inat": "Caille des blés",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cassenoix-mouchete": {
+    "nom": "Cassenoix moucheté",
+    "taxon": 204552,
+    "nom_inat": "Nucifraga caryocatactes",
+    "nom_fr_inat": "Cassenoix moucheté",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chardonneret-elegant": {
+    "nom": "Chardonneret élégant",
+    "taxon": 9398,
+    "nom_inat": "Carduelis carduelis",
+    "nom_fr_inat": "Chardonneret élégant",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chocard-a-bec-jaune": {
+    "nom": "Chocard à bec jaune",
+    "taxon": 8350,
+    "nom_inat": "Pyrrhocorax graculus",
+    "nom_fr_inat": "Chocard à bec jaune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "choucas-des-tours": {
+    "nom": "Choucas des tours",
+    "taxon": 336399,
+    "nom_inat": "Coloeus monedula",
+    "nom_fr_inat": "Choucas des tours",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cincle-plongeur": {
+    "nom": "Cincle plongeur",
+    "taxon": 7647,
+    "nom_inat": "Cinclus cinclus",
+    "nom_fr_inat": "Cincle plongeur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cisticole-des-joncs": {
+    "nom": "Cisticole des joncs",
+    "taxon": 7697,
+    "nom_inat": "Cisticola juncidis",
+    "nom_fr_inat": "Cisticole des joncs",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cochevis-de-thekla": {
+    "nom": "Cochevis de Thékla",
+    "taxon": 7359,
+    "nom_inat": "Galerida theklae",
+    "nom_fr_inat": "Cochevis de Thékla",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cochevis-huppe": {
+    "nom": "Cochevis huppé",
+    "taxon": 578607,
+    "nom_inat": "Galerida cristata",
+    "nom_fr_inat": "Cochevis huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "corbeau-freux": {
+    "nom": "Corbeau freux",
+    "taxon": 8029,
+    "nom_inat": "Corvus frugilegus",
+    "nom_fr_inat": "Corbeau freux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "coucou-geai": {
+    "nom": "Coucou geai",
+    "taxon": 1787,
+    "nom_inat": "Clamator glandarius",
+    "nom_fr_inat": "Coucou-geai",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "coucou-gris": {
+    "nom": "Coucou gris",
+    "taxon": 1907,
+    "nom_inat": "Cuculus canorus",
+    "nom_fr_inat": "Coucou gris",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "crave-a-bec-rouge": {
+    "nom": "Crave à bec rouge",
+    "taxon": 8349,
+    "nom_inat": "Pyrrhocorax pyrrhocorax",
+    "nom_fr_inat": "Crave à bec rouge",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "durbec-des-sapins": {
+    "nom": "Durbec des sapins",
+    "taxon": 9771,
+    "nom_inat": "Pinicola enucleator",
+    "nom_fr_inat": "durbec des sapins",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "engoulevent-a-collier-roux": {
+    "nom": "Engoulevent à collier roux",
+    "taxon": 19482,
+    "nom_inat": "Caprimulgus ruficollis",
+    "nom_fr_inat": "Engoulevent à collier roux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "engoulevent-d-europe": {
+    "nom": "Engoulevent d’Europe",
+    "taxon": 19410,
+    "nom_inat": "Caprimulgus europaeus",
+    "nom_fr_inat": "Engoulevent d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "etourneau-sansonnet": {
+    "nom": "Étourneau sansonnet",
+    "taxon": 14850,
+    "nom_inat": "Sturnus vulgaris",
+    "nom_fr_inat": "Étourneau sansonnet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "etourneau-unicolore": {
+    "nom": "Étourneau unicolore",
+    "taxon": 14849,
+    "nom_inat": "Sturnus unicolor",
+    "nom_fr_inat": "Étourneau unicolore",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faisan-de-colchide": {
+    "nom": "Faisan de Colchide",
+    "taxon": 981,
+    "nom_inat": "Phasianus colchicus",
+    "nom_fr_inat": "Faisan de Colchide",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-a-lunettes": {
+    "nom": "Fauvette à lunettes",
+    "taxon": 1289469,
+    "nom_inat": "Curruca conspicillata",
+    "nom_fr_inat": "Fauvette à lunettes",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-a-tete-noire": {
+    "nom": "Fauvette à tête noire",
+    "taxon": 15282,
+    "nom_inat": "Sylvia atricapilla",
+    "nom_fr_inat": "Fauvette à tête noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-babillarde": {
+    "nom": "Fauvette babillarde",
+    "taxon": 1289484,
+    "nom_inat": "Curruca curruca",
+    "nom_fr_inat": "Fauvette babillarde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-de-ruppell": {
+    "nom": "Fauvette de Rüppell",
+    "taxon": 1289474,
+    "nom_inat": "Curruca ruppeli",
+    "nom_fr_inat": "Fauvette de Rüppell",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-des-jardins": {
+    "nom": "Fauvette des jardins",
+    "taxon": 15302,
+    "nom_inat": "Sylvia borin",
+    "nom_fr_inat": "Fauvette des jardins",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-eperviere": {
+    "nom": "Fauvette épervière",
+    "taxon": 1289488,
+    "nom_inat": "Curruca nisoria",
+    "nom_fr_inat": "Fauvette épervière",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-grisette": {
+    "nom": "Fauvette grisette",
+    "taxon": 1289470,
+    "nom_inat": "Curruca communis",
+    "nom_fr_inat": "Fauvette grisette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-melanocephale": {
+    "nom": "Fauvette mélanocéphale",
+    "taxon": 1289472,
+    "nom_inat": "Curruca melanocephala",
+    "nom_fr_inat": "Fauvette mélanocéphale",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-passerinette": {
+    "nom": "Fauvette passerinette",
+    "taxon": 1289471,
+    "nom_inat": "Curruca iberiae",
+    "nom_fr_inat": "Fauvette passerinette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-pitchou": {
+    "nom": "Fauvette pitchou",
+    "taxon": 1289467,
+    "nom_inat": "Curruca undata",
+    "nom_fr_inat": "Fauvette pitchou",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-sarde": {
+    "nom": "Fauvette sarde",
+    "taxon": 1289468,
+    "nom_inat": "Curruca sarda",
+    "nom_fr_inat": "Fauvette sarde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "ganga-unibande": {
+    "nom": "Ganga unibande",
+    "taxon": 117088,
+    "nom_inat": "Pterocles orientalis",
+    "nom_fr_inat": "Ganga unibande",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "geai-des-chenes": {
+    "nom": "Geai des chênes",
+    "taxon": 8088,
+    "nom_inat": "Garrulus glandarius",
+    "nom_fr_inat": "Geai des chênes",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gelinotte-des-bois": {
+    "nom": "Gélinotte des bois",
+    "taxon": 558443,
+    "nom_inat": "Tetrastes bonasia",
+    "nom_fr_inat": "Gélinotte des bois",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "glareole-a-collier": {
+    "nom": "Glaréole à collier",
+    "taxon": 4604,
+    "nom_inat": "Glareola pratincola",
+    "nom_fr_inat": "Glaréole à collier",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gobemouche-a-collier": {
+    "nom": "Gobemouche à collier",
+    "taxon": 13133,
+    "nom_inat": "Ficedula albicollis",
+    "nom_fr_inat": "Gobemouche à collier",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gobemouche-gris": {
+    "nom": "Gobemouche gris",
+    "taxon": 12971,
+    "nom_inat": "Muscicapa striata",
+    "nom_fr_inat": "Gobemouche gris",
+    "a_verifier": false,
+    "photos_exclues": [
+      763157408
+    ]
+  },
+  "gobemouche-nain": {
+    "nom": "Gobemouche nain",
+    "taxon": 13113,
+    "nom_inat": "Ficedula parva",
+    "nom_fr_inat": "Gobemouche nain",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gobemouche-noir": {
+    "nom": "Gobemouche noir",
+    "taxon": 204512,
+    "nom_inat": "Ficedula hypoleuca",
+    "nom_fr_inat": "Gobemouche noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gorgebleue-a-miroir": {
+    "nom": "Gorgebleue à miroir",
+    "taxon": 13071,
+    "nom_inat": "Luscinia svecica",
+    "nom_fr_inat": "gorgebleue à miroir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-corbeau": {
+    "nom": "Grand Corbeau",
+    "taxon": 8010,
+    "nom_inat": "Corvus corax",
+    "nom_fr_inat": "Grand Corbeau",
+    "a_verifier": false,
+    "photos_exclues": [
+      206598519,
+      7566900,
+      588129000
+    ]
+  },
+  "grand-tetras": {
+    "nom": "Grand Tétras",
+    "taxon": 1026,
+    "nom_inat": "Tetrao urogallus",
+    "nom_fr_inat": "Grand Tétras",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grande-outarde": {
+    "nom": "Grande Outarde",
+    "taxon": 77,
+    "nom_inat": "Otis tarda",
+    "nom_fr_inat": "Grande Outarde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grimpereau-des-bois": {
+    "nom": "Grimpereau des bois",
+    "taxon": 7450,
+    "nom_inat": "Certhia familiaris",
+    "nom_fr_inat": "Grimpereau des bois",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grimpereau-des-jardins": {
+    "nom": "Grimpereau des jardins",
+    "taxon": 7462,
+    "nom_inat": "Certhia brachydactyla",
+    "nom_fr_inat": "Grimpereau des jardins",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grive-draine": {
+    "nom": "Grive draine",
+    "taxon": 12735,
+    "nom_inat": "Turdus viscivorus",
+    "nom_fr_inat": "Grive draine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grive-litorne": {
+    "nom": "Grive litorne",
+    "taxon": 12707,
+    "nom_inat": "Turdus pilaris",
+    "nom_fr_inat": "Grive litorne",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grive-mauvis": {
+    "nom": "Grive mauvis",
+    "taxon": 12749,
+    "nom_inat": "Turdus iliacus",
+    "nom_fr_inat": "Grive mauvis",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grive-musicienne": {
+    "nom": "Grive musicienne",
+    "taxon": 12748,
+    "nom_inat": "Turdus philomelos",
+    "nom_fr_inat": "Grive musicienne",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grosbec-casse-noyaux": {
+    "nom": "Grosbec casse-noyaux",
+    "taxon": 9801,
+    "nom_inat": "Coccothraustes coccothraustes",
+    "nom_fr_inat": "Gros-bec casse-noyaux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "guepier-d-europe": {
+    "nom": "Guêpier d’Europe",
+    "taxon": 2191,
+    "nom_inat": "Merops apiaster",
+    "nom_fr_inat": "Guêpier d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hirondelle-de-fenetre": {
+    "nom": "Hirondelle de fenêtre",
+    "taxon": 64705,
+    "nom_inat": "Delichon urbicum",
+    "nom_fr_inat": "Hirondelle de fenêtre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hirondelle-de-rivage": {
+    "nom": "Hirondelle de rivage",
+    "taxon": 11941,
+    "nom_inat": "Riparia riparia",
+    "nom_fr_inat": "Hirondelle de rivage",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hirondelle-de-rochers": {
+    "nom": "Hirondelle de rochers",
+    "taxon": 144788,
+    "nom_inat": "Ptyonoprogne rupestris",
+    "nom_fr_inat": "Hirondelle de rochers",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hirondelle-rousseline": {
+    "nom": "Hirondelle rousseline",
+    "taxon": 1584768,
+    "nom_inat": "Cecropis rufula",
+    "nom_fr_inat": "Hirondelle rousseline",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hirondelle-rustique": {
+    "nom": "Hirondelle rustique",
+    "taxon": 11901,
+    "nom_inat": "Hirundo rustica",
+    "nom_fr_inat": "Hirondelle rustique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "huppe-fasciee": {
+    "nom": "Huppe fasciée",
+    "taxon": 20969,
+    "nom_inat": "Upupa epops",
+    "nom_fr_inat": "Huppe fasciée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hypolais-des-oliviers": {
+    "nom": "Hypolaïs des oliviers",
+    "taxon": 116920,
+    "nom_inat": "Hippolais olivetorum",
+    "nom_fr_inat": "Hypolaïs des oliviers",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hypolais-icterine": {
+    "nom": "Hypolaïs ictérine",
+    "taxon": 116918,
+    "nom_inat": "Hippolais icterina",
+    "nom_fr_inat": "Hypolaïs ictérine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hypolais-pale": {
+    "nom": "Hypolaïs pâle",
+    "taxon": 201180,
+    "nom_inat": "Iduna pallida",
+    "nom_fr_inat": "Hypolaïs pâle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hypolais-polyglotte": {
+    "nom": "Hypolaïs polyglotte",
+    "taxon": 116923,
+    "nom_inat": "Hippolais polyglotta",
+    "nom_fr_inat": "Hypolaïs polyglotte",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "jaseur-boreal": {
+    "nom": "Jaseur boréal",
+    "taxon": 7429,
+    "nom_inat": "Bombycilla garrulus",
+    "nom_fr_inat": "Jaseur boréal",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "lagopede-alpin": {
+    "nom": "Lagopède alpin",
+    "taxon": 949,
+    "nom_inat": "Lagopus muta",
+    "nom_fr_inat": "Lagopède alpin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "lagopede-des-saules": {
+    "nom": "Lagopède des saules",
+    "taxon": 931,
+    "nom_inat": "Lagopus lagopus",
+    "nom_fr_inat": "Lagopède des saules",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "linotte-a-bec-jaune": {
+    "nom": "Linotte à bec jaune",
+    "taxon": 558633,
+    "nom_inat": "Linaria flavirostris",
+    "nom_fr_inat": "Linotte à bec jaune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "linotte-melodieuse": {
+    "nom": "Linotte mélodieuse",
+    "taxon": 558634,
+    "nom_inat": "Linaria cannabina",
+    "nom_fr_inat": "Linotte mélodieuse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "locustelle-fluviatile": {
+    "nom": "Locustelle fluviatile",
+    "taxon": 116938,
+    "nom_inat": "Locustella fluviatilis",
+    "nom_fr_inat": "Locustelle fluviatile",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "locustelle-luscinioide": {
+    "nom": "Locustelle luscinioïde",
+    "taxon": 116940,
+    "nom_inat": "Locustella luscinioides",
+    "nom_fr_inat": "Locustelle luscinioïde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "locustelle-tachetee": {
+    "nom": "Locustelle tachetée",
+    "taxon": 116941,
+    "nom_inat": "Locustella naevia",
+    "nom_fr_inat": "Locustelle tachetée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "loriot-d-europe": {
+    "nom": "Loriot d’Europe",
+    "taxon": 204556,
+    "nom_inat": "Oriolus oriolus",
+    "nom_fr_inat": "Loriot d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "lusciniole-a-moustaches": {
+    "nom": "Lusciniole à moustaches",
+    "taxon": 116799,
+    "nom_inat": "Acrocephalus melanopogon",
+    "nom_fr_inat": "Lusciniole à moustaches",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "martin-pecheur-d-europe": {
+    "nom": "Martin-pêcheur d’Europe",
+    "taxon": 2599,
+    "nom_inat": "Alcedo atthis",
+    "nom_fr_inat": "Martin-pêcheur d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "martinet-a-ventre-blanc": {
+    "nom": "Martinet à ventre blanc",
+    "taxon": 72516,
+    "nom_inat": "Tachymarptis melba",
+    "nom_fr_inat": "Martinet à ventre blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "martinet-noir": {
+    "nom": "Martinet noir",
+    "taxon": 6638,
+    "nom_inat": "Apus apus",
+    "nom_fr_inat": "Martinet noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "martinet-pale": {
+    "nom": "Martinet pâle",
+    "taxon": 6643,
+    "nom_inat": "Apus pallidus",
+    "nom_fr_inat": "Martinet pâle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "merle-a-plastron": {
+    "nom": "Merle à plastron",
+    "taxon": 12740,
+    "nom_inat": "Turdus torquatus",
+    "nom_fr_inat": "Merle à plastron",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "merle-bleu": {
+    "nom": "Merle bleu",
+    "taxon": 13141,
+    "nom_inat": "Monticola solitarius",
+    "nom_fr_inat": "Monticole bleu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "merle-de-roche": {
+    "nom": "Merle de roche",
+    "taxon": 13140,
+    "nom_inat": "Monticola saxatilis",
+    "nom_fr_inat": "Monticole de roche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "merle-noir": {
+    "nom": "Merle noir",
+    "taxon": 12716,
+    "nom_inat": "Turdus merula",
+    "nom_fr_inat": "Merle noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-a-longue-queue": {
+    "nom": "Mésange à longue queue",
+    "taxon": 7278,
+    "nom_inat": "Aegithalos caudatus",
+    "nom_fr_inat": "Orite à longue queue",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-bleue": {
+    "nom": "Mésange bleue",
+    "taxon": 144849,
+    "nom_inat": "Cyanistes caeruleus",
+    "nom_fr_inat": "Mésange bleue",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-boreale": {
+    "nom": "Mésange boréale",
+    "taxon": 144812,
+    "nom_inat": "Poecile montanus",
+    "nom_fr_inat": "Mésange boréale",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-charbonniere": {
+    "nom": "Mésange charbonnière",
+    "taxon": 203153,
+    "nom_inat": "Parus major",
+    "nom_fr_inat": "Mésange charbonnière",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-huppee": {
+    "nom": "Mésange huppée",
+    "taxon": 144830,
+    "nom_inat": "Lophophanes cristatus",
+    "nom_fr_inat": "Mésange huppée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-lapone": {
+    "nom": "Mésange lapone",
+    "taxon": 144822,
+    "nom_inat": "Poecile cinctus",
+    "nom_fr_inat": "mésange lapone",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-lugubre": {
+    "nom": "Mésange lugubre",
+    "taxon": 144808,
+    "nom_inat": "Poecile lugubris",
+    "nom_fr_inat": "Mésange lugubre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-noire": {
+    "nom": "Mésange noire",
+    "taxon": 144823,
+    "nom_inat": "Periparus ater",
+    "nom_fr_inat": "Mésange noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-remiz": {
+    "nom": "Mésange rémiz",
+    "taxon": 13676,
+    "nom_inat": "Remiz pendulinus",
+    "nom_fr_inat": "Rémiz penduline",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesangeai-imitateur": {
+    "nom": "Mésangeai imitateur",
+    "taxon": 8334,
+    "nom_inat": "Perisoreus infaustus",
+    "nom_fr_inat": "Mésangeai imitateur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "moineau-domestique": {
+    "nom": "Moineau domestique",
+    "taxon": 13858,
+    "nom_inat": "Passer domesticus",
+    "nom_fr_inat": "Moineau domestique",
+    "a_verifier": false,
+    "photos_exclues": [
+      212832926,
+      177949148,
+      188813127,
+      192993300,
+      195340755,
+      259238981,
+      56362792,
+      102367983,
+      480863142,
+      68778045,
+      348453291
+    ]
+  },
+  "moineau-espagnol": {
+    "nom": "Moineau espagnol",
+    "taxon": 13854,
+    "nom_inat": "Passer hispaniolensis",
+    "nom_fr_inat": "Moineau espagnol",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "moineau-friquet": {
+    "nom": "Moineau friquet",
+    "taxon": 13851,
+    "nom_inat": "Passer montanus",
+    "nom_fr_inat": "Moineau friquet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "moineau-soulcie": {
+    "nom": "Moineau soulcie",
+    "taxon": 14076,
+    "nom_inat": "Petronia petronia",
+    "nom_fr_inat": "Moineau soulcie",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "niverolle-alpine": {
+    "nom": "Niverolle alpine",
+    "taxon": 204544,
+    "nom_inat": "Montifringilla nivalis",
+    "nom_fr_inat": "Niverolle alpine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oedicneme-criard": {
+    "nom": "Œdicnème criard",
+    "taxon": 4923,
+    "nom_inat": "Burhinus oedicnemus",
+    "nom_fr_inat": "Œdicnème criard",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "outarde-canepetiere": {
+    "nom": "Outarde canepetière",
+    "taxon": 132,
+    "nom_inat": "Tetrax tetrax",
+    "nom_fr_inat": "Outarde canepetière",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "panure-a-moustaches": {
+    "nom": "Panure à moustaches",
+    "taxon": 117000,
+    "nom_inat": "Panurus biarmicus",
+    "nom_fr_inat": "Panure à moustaches",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "perdrix-bartavelle": {
+    "nom": "Perdrix bartavelle",
+    "taxon": 863,
+    "nom_inat": "Alectoris graeca",
+    "nom_fr_inat": "Perdrix bartavelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "perdrix-choukar": {
+    "nom": "Perdrix choukar",
+    "taxon": 846,
+    "nom_inat": "Alectoris chukar",
+    "nom_fr_inat": "Perdrix choukar",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "perdrix-gambra": {
+    "nom": "Perdrix gambra",
+    "taxon": 871,
+    "nom_inat": "Alectoris barbara",
+    "nom_fr_inat": "Perdrix gambra",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "perdrix-grise": {
+    "nom": "Perdrix grise",
+    "taxon": 831,
+    "nom_inat": "Perdix perdix",
+    "nom_fr_inat": "Perdrix grise",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "perdrix-rouge": {
+    "nom": "Perdrix rouge",
+    "taxon": 867,
+    "nom_inat": "Alectoris rufa",
+    "nom_fr_inat": "Perdrix rouge",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "phragmite-aquatique": {
+    "nom": "Phragmite aquatique",
+    "taxon": 117181,
+    "nom_inat": "Acrocephalus paludicola",
+    "nom_fr_inat": "Phragmite aquatique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "phragmite-des-joncs": {
+    "nom": "Phragmite des joncs",
+    "taxon": 116804,
+    "nom_inat": "Acrocephalus schoenobaenus",
+    "nom_fr_inat": "Phragmite des joncs",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-a-dos-blanc": {
+    "nom": "Pic à dos blanc",
+    "taxon": 17943,
+    "nom_inat": "Dendrocopos leucotos",
+    "nom_fr_inat": "Pic à dos blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-cendre": {
+    "nom": "Pic cendré",
+    "taxon": 18301,
+    "nom_inat": "Picus canus",
+    "nom_fr_inat": "Pic cendré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-epeiche": {
+    "nom": "Pic épeiche",
+    "taxon": 17871,
+    "nom_inat": "Dendrocopos major",
+    "nom_fr_inat": "Pic épeiche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-epeichette": {
+    "nom": "Pic épeichette",
+    "taxon": 792977,
+    "nom_inat": "Dryobates minor",
+    "nom_fr_inat": "Pic épeichette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-mar": {
+    "nom": "Pic mar",
+    "taxon": 792985,
+    "nom_inat": "Dendrocoptes medius",
+    "nom_fr_inat": "Pic mar",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-noir": {
+    "nom": "Pic noir",
+    "taxon": 17835,
+    "nom_inat": "Dryocopus martius",
+    "nom_fr_inat": "Pic noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-syriaque": {
+    "nom": "Pic syriaque",
+    "taxon": 17867,
+    "nom_inat": "Dendrocopos syriacus",
+    "nom_fr_inat": "Pic syriaque",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-tridactyle": {
+    "nom": "Pic tridactyle",
+    "taxon": 17669,
+    "nom_inat": "Picoides tridactylus",
+    "nom_fr_inat": "pic tridactyle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pic-vert": {
+    "nom": "Pic vert",
+    "taxon": 144243,
+    "nom_inat": "Picus viridis",
+    "nom_fr_inat": "Pic vert",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-bavarde": {
+    "nom": "Pie bavarde",
+    "taxon": 891696,
+    "nom_inat": "Pica pica",
+    "nom_fr_inat": "Pie bavarde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-bleue": {
+    "nom": "Pie bleue",
+    "taxon": 339684,
+    "nom_inat": "Cyanopica cooki",
+    "nom_fr_inat": "Pie-bleue ibérique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-grieche-a-poitrine-rose": {
+    "nom": "Pie-grièche à poitrine rose",
+    "taxon": 12054,
+    "nom_inat": "Lanius minor",
+    "nom_fr_inat": "Pie-grièche à poitrine rose",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-grieche-a-tete-rousse": {
+    "nom": "Pie-grièche à tête rousse",
+    "taxon": 12039,
+    "nom_inat": "Lanius senator",
+    "nom_fr_inat": "Pie-grièche à tête rousse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-grieche-ecorcheur": {
+    "nom": "Pie-grièche écorcheur",
+    "taxon": 12038,
+    "nom_inat": "Lanius collurio",
+    "nom_fr_inat": "Pie-grièche écorcheur",
+    "a_verifier": false,
+    "photos_exclues": [
+      197615438
+    ]
+  },
+  "pie-grieche-grise": {
+    "nom": "Pie-grièche grise",
+    "taxon": 559070,
+    "nom_inat": "Lanius excubitor",
+    "nom_fr_inat": "Pie-grièche grise",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pie-grieche-masquee": {
+    "nom": "Pie-grièche masquée",
+    "taxon": 12023,
+    "nom_inat": "Lanius nubicus",
+    "nom_fr_inat": "Pie-grièche masquée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pigeon-colombin": {
+    "nom": "Pigeon colombin",
+    "taxon": 3033,
+    "nom_inat": "Columba oenas",
+    "nom_fr_inat": "Pigeon colombin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pigeon-ramier": {
+    "nom": "Pigeon ramier",
+    "taxon": 3048,
+    "nom_inat": "Columba palumbus",
+    "nom_fr_inat": "Pigeon ramier",
+    "a_verifier": false,
+    "photos_exclues": [
+      119839231,
+      691077994,
+      462304771
+    ]
+  },
+  "pinson-des-arbres": {
+    "nom": "Pinson des arbres",
+    "taxon": 10070,
+    "nom_inat": "Fringilla coelebs",
+    "nom_fr_inat": "Pinson des arbres",
+    "a_verifier": false,
+    "photos_exclues": [
+      619867455,
+      352779229
+    ]
+  },
+  "pinson-du-nord": {
+    "nom": "Pinson du Nord",
+    "taxon": 10069,
+    "nom_inat": "Fringilla montifringilla",
+    "nom_fr_inat": "Pinson du Nord",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pipit-a-gorge-rousse": {
+    "nom": "Pipit à gorge rousse",
+    "taxon": 13721,
+    "nom_inat": "Anthus cervinus",
+    "nom_fr_inat": "Pipit à gorge rousse",
+    "a_verifier": false,
+    "photos_exclues": [
+      515186784,
+      262087458
+    ]
+  },
+  "pipit-des-arbres": {
+    "nom": "Pipit des arbres",
+    "taxon": 13711,
+    "nom_inat": "Anthus trivialis",
+    "nom_fr_inat": "Pipit des arbres",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pipit-des-pres": {
+    "nom": "Pipit des prés",
+    "taxon": 13729,
+    "nom_inat": "Anthus pratensis",
+    "nom_fr_inat": "Pipit farlouse",
+    "a_verifier": false,
+    "photos_exclues": [
+      470501685,
+      465026790
+    ]
+  },
+  "pipit-rousseline": {
+    "nom": "Pipit rousseline",
+    "taxon": 13712,
+    "nom_inat": "Anthus campestris",
+    "nom_fr_inat": "Pipit rousseline",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pouillot-boreal": {
+    "nom": "Pouillot boréal",
+    "taxon": 117008,
+    "nom_inat": "Phylloscopus borealis",
+    "nom_fr_inat": "Pouillot boréal",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pouillot-verdatre": {
+    "nom": "Pouillot verdâtre",
+    "taxon": 117054,
+    "nom_inat": "Phylloscopus trochiloides",
+    "nom_fr_inat": "Pouillot verdâtre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "roitelet-huppe": {
+    "nom": "Roitelet huppé",
+    "taxon": 793469,
+    "nom_inat": "Regulus regulus",
+    "nom_fr_inat": "Roitelet huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "roitelet-triple-bandeau": {
+    "nom": "Roitelet triple bandeau",
+    "taxon": 117097,
+    "nom_inat": "Regulus ignicapilla",
+    "nom_fr_inat": "Roitelet triple-bandeau",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rollier-d-europe": {
+    "nom": "Rollier d’Europe",
+    "taxon": 2266,
+    "nom_inat": "Coracias garrulus",
+    "nom_fr_inat": "Rollier d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "roselin-cramoisi": {
+    "nom": "Roselin cramoisi",
+    "taxon": 9639,
+    "nom_inat": "Carpodacus erythrinus",
+    "nom_fr_inat": "Roselin cramoisi",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rossignol-philomele": {
+    "nom": "Rossignol philomèle",
+    "taxon": 13079,
+    "nom_inat": "Luscinia megarhynchos",
+    "nom_fr_inat": "Rossignol philomèle",
+    "a_verifier": false,
+    "photos_exclues": [
+      640725493
+    ]
+  },
+  "rossignol-progne": {
+    "nom": "Rossignol progné",
+    "taxon": 13075,
+    "nom_inat": "Luscinia luscinia",
+    "nom_fr_inat": "Rossignol progné",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rougegorge-familier": {
+    "nom": "Rougegorge familier",
+    "taxon": 13094,
+    "nom_inat": "Erithacus rubecula",
+    "nom_fr_inat": "Rougegorge familier",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rougequeue-a-front-blanc": {
+    "nom": "Rougequeue à front blanc",
+    "taxon": 12992,
+    "nom_inat": "Phoenicurus phoenicurus",
+    "nom_fr_inat": "Rougequeue à front blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rougequeue-noir": {
+    "nom": "Rougequeue noir",
+    "taxon": 13000,
+    "nom_inat": "Phoenicurus ochruros",
+    "nom_fr_inat": "Rougequeue noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rousserolle-des-buissons": {
+    "nom": "Rousserolle des buissons",
+    "taxon": 116797,
+    "nom_inat": "Acrocephalus dumetorum",
+    "nom_fr_inat": "Rousserolle des buissons",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rousserolle-effarvatte": {
+    "nom": "Rousserolle effarvatte",
+    "taxon": 204455,
+    "nom_inat": "Acrocephalus scirpaceus",
+    "nom_fr_inat": "Rousserolle effarvatte",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rousserolle-turdoide": {
+    "nom": "Rousserolle turdoïde",
+    "taxon": 204456,
+    "nom_inat": "Acrocephalus arundinaceus",
+    "nom_fr_inat": "Rousserolle turdoïde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rousserolle-verderolle": {
+    "nom": "Rousserolle verderolle",
+    "taxon": 116802,
+    "nom_inat": "Acrocephalus palustris",
+    "nom_fr_inat": "Rousserolle verderolle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "serin-cini": {
+    "nom": "Serin cini",
+    "taxon": 9236,
+    "nom_inat": "Serinus serinus",
+    "nom_fr_inat": "Serin cini",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sirli-de-dupont": {
+    "nom": "Sirli de Dupont",
+    "taxon": 7416,
+    "nom_inat": "Chersophilus duponti",
+    "nom_fr_inat": "Sirli de Dupont",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sittelle-corse": {
+    "nom": "Sittelle corse",
+    "taxon": 14832,
+    "nom_inat": "Sitta whiteheadi",
+    "nom_fr_inat": "Sittelle corse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sittelle-des-rochers": {
+    "nom": "Sittelle des rochers",
+    "taxon": 14836,
+    "nom_inat": "Sitta tephronota",
+    "nom_fr_inat": "Sittelle des rochers",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sittelle-torchepot": {
+    "nom": "Sittelle torchepot",
+    "taxon": 14824,
+    "nom_inat": "Sitta europaea",
+    "nom_fr_inat": "Sittelle torchepot",
+    "a_verifier": false,
+    "photos_exclues": [
+      28510014
+    ]
+  },
+  "sizerin-blanchatre": {
+    "nom": "Sizerin blanchâtre",
+    "taxon": 145300,
+    "nom_inat": "Acanthis flammea",
+    "nom_fr_inat": "Sizerin flammé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sizerin-flamme": {
+    "nom": "Sizerin flammé",
+    "taxon": 145300,
+    "nom_inat": "Acanthis flammea",
+    "nom_fr_inat": "Sizerin flammé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tarin-des-aulnes": {
+    "nom": "Tarin des aulnes",
+    "taxon": 145303,
+    "nom_inat": "Spinus spinus",
+    "nom_fr_inat": "Tarin des aulnes",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tetras-lyre": {
+    "nom": "Tétras lyre",
+    "taxon": 1289697,
+    "nom_inat": "Lyrurus tetrix",
+    "nom_fr_inat": "Tétras lyre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tichodrome-echelette": {
+    "nom": "Tichodrome échelette",
+    "taxon": 14840,
+    "nom_inat": "Tichodroma muraria",
+    "nom_fr_inat": "Tichodrome échelette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "torcol-fourmilier": {
+    "nom": "Torcol fourmilier",
+    "taxon": 18448,
+    "nom_inat": "Jynx torquilla",
+    "nom_fr_inat": "Torcol fourmilier",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tourterelle-des-bois": {
+    "nom": "Tourterelle des bois",
+    "taxon": 2938,
+    "nom_inat": "Streptopelia turtur",
+    "nom_fr_inat": "Tourterelle des bois",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tourterelle-turque": {
+    "nom": "Tourterelle turque",
+    "taxon": 2969,
+    "nom_inat": "Streptopelia decaocto",
+    "nom_fr_inat": "Tourterelle turque",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-isabelle": {
+    "nom": "Traquet isabelle",
+    "taxon": 12837,
+    "nom_inat": "Oenanthe isabellina",
+    "nom_fr_inat": "Traquet isabelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-motteux": {
+    "nom": "Traquet motteux",
+    "taxon": 12822,
+    "nom_inat": "Oenanthe oenanthe",
+    "nom_fr_inat": "Traquet motteux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-oreillard": {
+    "nom": "Traquet oreillard",
+    "taxon": 12825,
+    "nom_inat": "Oenanthe hispanica",
+    "nom_fr_inat": "Traquet oreillard",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-patre": {
+    "nom": "Traquet pâtre",
+    "taxon": 201192,
+    "nom_inat": "Saxicola rubicola",
+    "nom_fr_inat": "Tarier pâtre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-pie": {
+    "nom": "Traquet pie",
+    "taxon": 12830,
+    "nom_inat": "Oenanthe pleschanka",
+    "nom_fr_inat": "Traquet pie",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-rieur": {
+    "nom": "Traquet rieur",
+    "taxon": 12838,
+    "nom_inat": "Oenanthe leucura",
+    "nom_fr_inat": "Traquet rieur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "traquet-tarier": {
+    "nom": "Traquet tarier",
+    "taxon": 12908,
+    "nom_inat": "Saxicola rubetra",
+    "nom_fr_inat": "Tarier des prés",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "troglodyte-mignon": {
+    "nom": "Troglodyte mignon",
+    "taxon": 1720028,
+    "nom_inat": "Nannus troglodytes",
+    "nom_fr_inat": "Troglodyte mignon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "turnix-d-andalousie": {
+    "nom": "Turnix d’Andalousie",
+    "taxon": 20887,
+    "nom_inat": "Turnix sylvaticus",
+    "nom_fr_inat": "Turnix d'Andalousie",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "venturon-montagnard": {
+    "nom": "Venturon montagnard",
+    "taxon": 9237,
+    "nom_inat": "Carduelis citrinella",
+    "nom_fr_inat": "Venturon montagnard",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "verdier-d-europe": {
+    "nom": "Verdier d’Europe",
+    "taxon": 145360,
+    "nom_inat": "Chloris chloris",
+    "nom_fr_inat": "Verdier d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "aigrette-garzette": {
+    "nom": "Aigrette garzette",
+    "taxon": 4943,
+    "nom_inat": "Egretta garzetta",
+    "nom_fr_inat": "Aigrette garzette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "avocette-elegante": {
+    "nom": "Avocette élégante",
+    "taxon": 4883,
+    "nom_inat": "Recurvirostra avosetta",
+    "nom_fr_inat": "Avocette élégante",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "barge-a-queue-noire": {
+    "nom": "Barge à queue noire",
+    "taxon": 3947,
+    "nom_inat": "Limosa limosa",
+    "nom_fr_inat": "Barge à queue noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "barge-rousse": {
+    "nom": "Barge rousse",
+    "taxon": 3951,
+    "nom_inat": "Limosa lapponica",
+    "nom_fr_inat": "Barge rousse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasse-des-bois": {
+    "nom": "Bécasse des bois",
+    "taxon": 3931,
+    "nom_inat": "Scolopax rusticola",
+    "nom_fr_inat": "Bécasse des bois",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-de-temminck": {
+    "nom": "Bécasseau de Temminck",
+    "taxon": 3837,
+    "nom_inat": "Calidris temminckii",
+    "nom_fr_inat": "Bécasseau de Temminck",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-falcinelle": {
+    "nom": "Bécasseau falcinelle",
+    "taxon": 339594,
+    "nom_inat": "Calidris falcinellus",
+    "nom_fr_inat": "Bécasseau falcinelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-maubeche": {
+    "nom": "Bécasseau maubèche",
+    "taxon": 3845,
+    "nom_inat": "Calidris canutus",
+    "nom_fr_inat": "Bécasseau maubèche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-minute": {
+    "nom": "Bécasseau minute",
+    "taxon": 3838,
+    "nom_inat": "Calidris minuta",
+    "nom_fr_inat": "Bécasseau minute",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-sanderling": {
+    "nom": "Bécasseau sanderling",
+    "taxon": 3849,
+    "nom_inat": "Calidris alba",
+    "nom_fr_inat": "Bécasseau sanderling",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-variable": {
+    "nom": "Bécasseau variable",
+    "taxon": 3857,
+    "nom_inat": "Calidris alpina",
+    "nom_fr_inat": "Bécasseau variable",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becasseau-violet": {
+    "nom": "Bécasseau violet",
+    "taxon": 3856,
+    "nom_inat": "Calidris maritima",
+    "nom_fr_inat": "Bécasseau violet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becassine-des-marais": {
+    "nom": "Bécassine des marais",
+    "taxon": 318836,
+    "nom_inat": "Gallinago gallinago",
+    "nom_fr_inat": "Bécassine des marais",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becassine-double": {
+    "nom": "Bécassine double",
+    "taxon": 3919,
+    "nom_inat": "Gallinago media",
+    "nom_fr_inat": "Bécassine double",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "becassine-sourde": {
+    "nom": "Bécassine sourde",
+    "taxon": 3911,
+    "nom_inat": "Lymnocryptes minimus",
+    "nom_fr_inat": "Bécassine sourde",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bernache-cravant": {
+    "nom": "Bernache cravant",
+    "taxon": 7087,
+    "nom_inat": "Branta bernicla",
+    "nom_fr_inat": "Bernache cravant",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bernache-du-canada": {
+    "nom": "Bernache du Canada",
+    "taxon": 7089,
+    "nom_inat": "Branta canadensis",
+    "nom_fr_inat": "Bernache du Canada",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bihoreau-gris": {
+    "nom": "Bihoreau gris",
+    "taxon": 4981,
+    "nom_inat": "Nycticorax nycticorax",
+    "nom_fr_inat": "Bihoreau gris",
+    "a_verifier": false,
+    "photos_exclues": [
+      635998804,
+      422764552
+    ]
+  },
+  "blongios-nain": {
+    "nom": "Blongios nain",
+    "taxon": 1578961,
+    "nom_inat": "Botaurus minutus",
+    "nom_fr_inat": "Blongios nain",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "butor-etoile": {
+    "nom": "Butor étoilé",
+    "taxon": 5033,
+    "nom_inat": "Botaurus stellaris",
+    "nom_fr_inat": "Butor étoilé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "canard-chipeau": {
+    "nom": "Canard chipeau",
+    "taxon": 558439,
+    "nom_inat": "Mareca strepera",
+    "nom_fr_inat": "Canard chipeau",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "canard-colvert": {
+    "nom": "Canard colvert",
+    "taxon": 6930,
+    "nom_inat": "Anas platyrhynchos",
+    "nom_fr_inat": "Canard colvert",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "canard-pilet": {
+    "nom": "Canard pilet",
+    "taxon": 6933,
+    "nom_inat": "Anas acuta",
+    "nom_fr_inat": "Canard pilet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "canard-siffleur": {
+    "nom": "Canard siffleur",
+    "taxon": 558441,
+    "nom_inat": "Mareca penelope",
+    "nom_fr_inat": "Canard siffleur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "canard-souchet": {
+    "nom": "Canard souchet",
+    "taxon": 558438,
+    "nom_inat": "Spatula clypeata",
+    "nom_fr_inat": "Canard souchet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-aboyeur": {
+    "nom": "Chevalier aboyeur",
+    "taxon": 3878,
+    "nom_inat": "Tringa nebularia",
+    "nom_fr_inat": "Chevalier aboyeur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-arlequin": {
+    "nom": "Chevalier arlequin",
+    "taxon": 3882,
+    "nom_inat": "Tringa erythropus",
+    "nom_fr_inat": "Chevalier arlequin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-culblanc": {
+    "nom": "Chevalier culblanc",
+    "taxon": 3885,
+    "nom_inat": "Tringa ochropus",
+    "nom_fr_inat": "Chevalier cul-blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-gambette": {
+    "nom": "Chevalier gambette",
+    "taxon": 3879,
+    "nom_inat": "Tringa totanus",
+    "nom_fr_inat": "Chevalier gambette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-guignette": {
+    "nom": "Chevalier guignette",
+    "taxon": 3978,
+    "nom_inat": "Actitis hypoleucos",
+    "nom_fr_inat": "Chevalier guignette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevalier-sylvain": {
+    "nom": "Chevalier sylvain",
+    "taxon": 3888,
+    "nom_inat": "Tringa glareola",
+    "nom_fr_inat": "Chevalier sylvain",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cigogne-blanche": {
+    "nom": "Cigogne blanche",
+    "taxon": 4733,
+    "nom_inat": "Ciconia ciconia",
+    "nom_fr_inat": "Cigogne blanche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cigogne-noire": {
+    "nom": "Cigogne noire",
+    "taxon": 4736,
+    "nom_inat": "Ciconia nigra",
+    "nom_fr_inat": "Cigogne noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "combattant-varie": {
+    "nom": "Combattant varié",
+    "taxon": 339593,
+    "nom_inat": "Calidris pugnax",
+    "nom_fr_inat": "Combattant varié",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cormoran-huppe": {
+    "nom": "Cormoran huppé",
+    "taxon": 1289604,
+    "nom_inat": "Gulosus aristotelis",
+    "nom_fr_inat": "Cormoran huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cormoran-pygmee": {
+    "nom": "Cormoran pygmée",
+    "taxon": 979813,
+    "nom_inat": "Microcarbo pygmaeus",
+    "nom_fr_inat": "Cormoran pygmée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "courlis-cendre": {
+    "nom": "Courlis cendré",
+    "taxon": 3896,
+    "nom_inat": "Numenius arquata",
+    "nom_fr_inat": "Courlis cendré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "courlis-corlieu": {
+    "nom": "Courlis corlieu",
+    "taxon": 3901,
+    "nom_inat": "Numenius phaeopus",
+    "nom_fr_inat": "Courlis corlieu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cygne-chanteur": {
+    "nom": "Cygne chanteur",
+    "taxon": 6916,
+    "nom_inat": "Cygnus cygnus",
+    "nom_fr_inat": "Cygne chanteur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cygne-tubercule": {
+    "nom": "Cygne tuberculé",
+    "taxon": 6921,
+    "nom_inat": "Cygnus olor",
+    "nom_fr_inat": "Cygne tuberculé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "echasse-blanche": {
+    "nom": "Échasse blanche",
+    "taxon": 4835,
+    "nom_inat": "Himantopus himantopus",
+    "nom_fr_inat": "Échasse blanche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "eider-a-duvet": {
+    "nom": "Eider à duvet",
+    "taxon": 7024,
+    "nom_inat": "Somateria mollissima",
+    "nom_fr_inat": "eider à duvet",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "erismature-a-tete-blanche": {
+    "nom": "Érismature à tête blanche",
+    "taxon": 7081,
+    "nom_inat": "Oxyura leucocephala",
+    "nom_fr_inat": "Érismature à tête blanche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "flamant-rose": {
+    "nom": "Flamant rose",
+    "taxon": 73222,
+    "nom_inat": "Phoenicopterus roseus",
+    "nom_fr_inat": "Flamant rose",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "foulque-caronculee": {
+    "nom": "Foulque caronculée",
+    "taxon": 487,
+    "nom_inat": "Fulica cristata",
+    "nom_fr_inat": "Foulque à crête",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "foulque-macroule": {
+    "nom": "Foulque macroule",
+    "taxon": 482,
+    "nom_inat": "Fulica atra",
+    "nom_fr_inat": "Foulque macroule",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fuligule-milouin": {
+    "nom": "Fuligule milouin",
+    "taxon": 7045,
+    "nom_inat": "Aythya ferina",
+    "nom_fr_inat": "Fuligule milouin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fuligule-milouinan": {
+    "nom": "Fuligule milouinan",
+    "taxon": 7047,
+    "nom_inat": "Aythya marila",
+    "nom_fr_inat": "Fuligule milouinan",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fuligule-morillon": {
+    "nom": "Fuligule morillon",
+    "taxon": 7046,
+    "nom_inat": "Aythya fuligula",
+    "nom_fr_inat": "Fuligule morillon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fuligule-nyroca": {
+    "nom": "Fuligule nyroca",
+    "taxon": 7055,
+    "nom_inat": "Aythya nyroca",
+    "nom_fr_inat": "Fuligule nyroca",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "garrot-a-oeil-d-or": {
+    "nom": "Garrot à œil d’or",
+    "taxon": 6990,
+    "nom_inat": "Bucephala clangula",
+    "nom_fr_inat": "Garrot à oeil d'or",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-cormoran": {
+    "nom": "Grand Cormoran",
+    "taxon": 4270,
+    "nom_inat": "Phalacrocorax carbo",
+    "nom_fr_inat": "Grand Cormoran",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-gravelot": {
+    "nom": "Grand Gravelot",
+    "taxon": 4801,
+    "nom_inat": "Charadrius hiaticula",
+    "nom_fr_inat": "Pluvier grand-gravelot",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gravelot-a-collier-interrompu": {
+    "nom": "Gravelot à collier interrompu",
+    "taxon": 1505620,
+    "nom_inat": "Anarhynchus alexandrinus",
+    "nom_fr_inat": "Pluvier à collier interrompu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grebe-a-cou-noir": {
+    "nom": "Grèbe à cou noir",
+    "taxon": 4205,
+    "nom_inat": "Podiceps nigricollis",
+    "nom_fr_inat": "Grèbe à cou noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grebe-castagneux": {
+    "nom": "Grèbe castagneux",
+    "taxon": 4237,
+    "nom_inat": "Tachybaptus ruficollis",
+    "nom_fr_inat": "Grèbe castagneux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grebe-esclavon": {
+    "nom": "Grèbe esclavon",
+    "taxon": 4209,
+    "nom_inat": "Podiceps auritus",
+    "nom_fr_inat": "Grèbe esclavon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grebe-huppe": {
+    "nom": "Grèbe huppé",
+    "taxon": 4208,
+    "nom_inat": "Podiceps cristatus",
+    "nom_fr_inat": "Grèbe huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grebe-jougris": {
+    "nom": "Grèbe jougris",
+    "taxon": 4224,
+    "nom_inat": "Podiceps grisegena",
+    "nom_fr_inat": "Grèbe jougris",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grue-cendree": {
+    "nom": "Grue cendrée",
+    "taxon": 41,
+    "nom_inat": "Grus grus",
+    "nom_fr_inat": "Grue cendrée",
+    "a_verifier": false,
+    "photos_exclues": [
+      306410172
+    ]
+  },
+  "guifette-leucoptere": {
+    "nom": "Guifette leucoptère",
+    "taxon": 4514,
+    "nom_inat": "Chlidonias leucopterus",
+    "nom_fr_inat": "Guifette leucoptère",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "guifette-moustac": {
+    "nom": "Guifette moustac",
+    "taxon": 62148,
+    "nom_inat": "Chlidonias hybrida",
+    "nom_fr_inat": "Guifette moustac",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "guifette-noire": {
+    "nom": "Guifette noire",
+    "taxon": 4512,
+    "nom_inat": "Chlidonias niger",
+    "nom_fr_inat": "Guifette noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "harelde-boreale": {
+    "nom": "Harelde boréale",
+    "taxon": 7170,
+    "nom_inat": "Clangula hyemalis",
+    "nom_fr_inat": "Harelde boréale",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "harle-bievre": {
+    "nom": "Harle bièvre",
+    "taxon": 7004,
+    "nom_inat": "Mergus merganser",
+    "nom_fr_inat": "Harle bièvre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "harle-huppe": {
+    "nom": "Harle huppé",
+    "taxon": 6996,
+    "nom_inat": "Mergus serrator",
+    "nom_fr_inat": "Harle huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "heron-cendre": {
+    "nom": "Héron cendré",
+    "taxon": 4954,
+    "nom_inat": "Ardea cinerea",
+    "nom_fr_inat": "Héron cendré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "heron-crabier": {
+    "nom": "Héron crabier",
+    "taxon": 4994,
+    "nom_inat": "Ardeola ralloides",
+    "nom_fr_inat": "Crabier chevelu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "heron-garde-boeufs": {
+    "nom": "Héron garde-bœufs",
+    "taxon": 411086,
+    "nom_inat": "Ardea ibis",
+    "nom_fr_inat": "Héron garde-boeufs",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "heron-pourpre": {
+    "nom": "Héron pourpré",
+    "taxon": 4951,
+    "nom_inat": "Ardea purpurea",
+    "nom_fr_inat": "Héron pourpré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "huitrier-pie": {
+    "nom": "Huîtrier pie",
+    "taxon": 4843,
+    "nom_inat": "Haematopus ostralegus",
+    "nom_fr_inat": "Huîtrier pie",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "ibis-falcinelle": {
+    "nom": "Ibis falcinelle",
+    "taxon": 3756,
+    "nom_inat": "Plegadis falcinellus",
+    "nom_fr_inat": "Ibis falcinelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "macreuse-brune": {
+    "nom": "Macreuse brune",
+    "taxon": 850858,
+    "nom_inat": "Melanitta fusca",
+    "nom_fr_inat": "Macreuse brune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "macreuse-noire": {
+    "nom": "Macreuse noire",
+    "taxon": 144221,
+    "nom_inat": "Melanitta nigra",
+    "nom_fr_inat": "Macreuse noire",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "marouette-de-baillon": {
+    "nom": "Marouette de Baillon",
+    "taxon": 508920,
+    "nom_inat": "Zapornia pusilla",
+    "nom_fr_inat": "Marouette de Baillon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "marouette-ponctuee": {
+    "nom": "Marouette ponctuée",
+    "taxon": 178,
+    "nom_inat": "Porzana porzana",
+    "nom_fr_inat": "Marouette ponctuée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "marouette-poussin": {
+    "nom": "Marouette poussin",
+    "taxon": 508919,
+    "nom_inat": "Zapornia parva",
+    "nom_fr_inat": "Marouette poussin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "nette-rousse": {
+    "nom": "Nette rousse",
+    "taxon": 7122,
+    "nom_inat": "Netta rufina",
+    "nom_fr_inat": "Nette rousse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oie-a-bec-court": {
+    "nom": "Oie à bec court",
+    "taxon": 7007,
+    "nom_inat": "Anser brachyrhynchus",
+    "nom_fr_inat": "oie à bec court",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oie-cendree": {
+    "nom": "Oie cendrée",
+    "taxon": 7018,
+    "nom_inat": "Anser anser",
+    "nom_fr_inat": "Oie cendrée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oie-naine": {
+    "nom": "Oie naine",
+    "taxon": 7013,
+    "nom_inat": "Anser erythropus",
+    "nom_fr_inat": "Oie naine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oie-rieuse": {
+    "nom": "Oie rieuse",
+    "taxon": 7019,
+    "nom_inat": "Anser albifrons",
+    "nom_fr_inat": "Oie rieuse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "petit-gravelot": {
+    "nom": "Petit Gravelot",
+    "taxon": 1580336,
+    "nom_inat": "Thinornis dubius",
+    "nom_fr_inat": "Pluvier petit-gravelot",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "plongeon-arctique": {
+    "nom": "Plongeon arctique",
+    "taxon": 4623,
+    "nom_inat": "Gavia arctica",
+    "nom_fr_inat": "Plongeon arctique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "plongeon-catmarin": {
+    "nom": "Plongeon catmarin",
+    "taxon": 4627,
+    "nom_inat": "Gavia stellata",
+    "nom_fr_inat": "plongeon catmarin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pluvier-argente": {
+    "nom": "Pluvier argenté",
+    "taxon": 4892,
+    "nom_inat": "Pluvialis squatarola",
+    "nom_fr_inat": "Pluvier argenté",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pluvier-dore": {
+    "nom": "Pluvier doré",
+    "taxon": 4889,
+    "nom_inat": "Pluvialis apricaria",
+    "nom_fr_inat": "Pluvier doré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pluvier-guignard": {
+    "nom": "Pluvier guignard",
+    "taxon": 4788,
+    "nom_inat": "Eudromias morinellus",
+    "nom_fr_inat": "Guignard d'Eurasie",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "poule-d-eau": {
+    "nom": "Poule d’eau",
+    "taxon": 201282,
+    "nom_inat": "Gallinula chloropus",
+    "nom_fr_inat": "Gallinule poule-d'eau",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rale-d-eau": {
+    "nom": "Râle d’eau",
+    "taxon": 513926,
+    "nom_inat": "Rallus aquaticus",
+    "nom_fr_inat": "Râle d'eau",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "rale-des-genets": {
+    "nom": "Râle des genêts",
+    "taxon": 443,
+    "nom_inat": "Crex crex",
+    "nom_fr_inat": "Râle des genêts",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sarcelle-d-ete": {
+    "nom": "Sarcelle d’été",
+    "taxon": 558429,
+    "nom_inat": "Spatula querquedula",
+    "nom_fr_inat": "Sarcelle d'été",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sarcelle-d-hiver": {
+    "nom": "Sarcelle d’hiver",
+    "taxon": 6937,
+    "nom_inat": "Anas crecca",
+    "nom_fr_inat": "Sarcelle d'hiver",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "sarcelle-marbree": {
+    "nom": "Sarcelle marbrée",
+    "taxon": 7139,
+    "nom_inat": "Marmaronetta angustirostris",
+    "nom_fr_inat": "Marmaronette marbrée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "spatule-blanche": {
+    "nom": "Spatule blanche",
+    "taxon": 3731,
+    "nom_inat": "Platalea leucorodia",
+    "nom_fr_inat": "Spatule blanche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tadorne-casarca": {
+    "nom": "Tadorne casarca",
+    "taxon": 7068,
+    "nom_inat": "Tadorna ferruginea",
+    "nom_fr_inat": "Tadorne casarca",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tadorne-de-belon": {
+    "nom": "Tadorne de Belon",
+    "taxon": 7067,
+    "nom_inat": "Tadorna tadorna",
+    "nom_fr_inat": "Tadorne de Belon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "taleve-sultane": {
+    "nom": "Talève sultane",
+    "taxon": 475028,
+    "nom_inat": "Porphyrio porphyrio",
+    "nom_fr_inat": "Talève sultane",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "tournepierre-a-collier": {
+    "nom": "Tournepierre à collier",
+    "taxon": 3938,
+    "nom_inat": "Arenaria interpres",
+    "nom_fr_inat": "Tournepierre à collier",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "vanneau-eperonne": {
+    "nom": "Vanneau éperonné",
+    "taxon": 4866,
+    "nom_inat": "Vanellus spinosus",
+    "nom_fr_inat": "Vanneau à éperons",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "vanneau-huppe": {
+    "nom": "Vanneau huppé",
+    "taxon": 4857,
+    "nom_inat": "Vanellus vanellus",
+    "nom_fr_inat": "Vanneau huppé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "aigle-botte": {
+    "nom": "Aigle botté",
+    "taxon": 5154,
+    "nom_inat": "Hieraaetus pennatus",
+    "nom_fr_inat": "Aigle botté",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "aigle-de-bonelli": {
+    "nom": "Aigle de Bonelli",
+    "taxon": 144467,
+    "nom_inat": "Aquila fasciata",
+    "nom_fr_inat": "Aigle de Bonelli",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "aigle-imperial": {
+    "nom": "Aigle impérial",
+    "taxon": 5071,
+    "nom_inat": "Aquila heliaca",
+    "nom_fr_inat": "Aigle impérial",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "aigle-royal": {
+    "nom": "Aigle royal",
+    "taxon": 5074,
+    "nom_inat": "Aquila chrysaetos",
+    "nom_fr_inat": "Aigle royal",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "autour-des-palombes": {
+    "nom": "Autour des palombes",
+    "taxon": 1579015,
+    "nom_inat": "Astur gentilis",
+    "nom_fr_inat": "Autour des Palombes",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "balbuzard-pecheur": {
+    "nom": "Balbuzard pêcheur",
+    "taxon": 116999,
+    "nom_inat": "Pandion haliaetus",
+    "nom_fr_inat": "Balbuzard pêcheur",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bondree-apivore": {
+    "nom": "Bondrée apivore",
+    "taxon": 5325,
+    "nom_inat": "Pernis apivorus",
+    "nom_fr_inat": "Bondrée apivore",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "busard-cendre": {
+    "nom": "Busard cendré",
+    "taxon": 5167,
+    "nom_inat": "Circus pygargus",
+    "nom_fr_inat": "Busard cendré",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "busard-des-roseaux": {
+    "nom": "Busard des roseaux",
+    "taxon": 5173,
+    "nom_inat": "Circus aeruginosus",
+    "nom_fr_inat": "Busard des roseaux",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "busard-saint-martin": {
+    "nom": "Busard Saint-Martin",
+    "taxon": 559064,
+    "nom_inat": "Circus cyaneus",
+    "nom_fr_inat": "Busard Saint-Martin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "buse-feroce": {
+    "nom": "Buse féroce",
+    "taxon": 5192,
+    "nom_inat": "Buteo rufinus",
+    "nom_fr_inat": "Buse féroce",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "buse-pattue": {
+    "nom": "Buse pattue",
+    "taxon": 5200,
+    "nom_inat": "Buteo lagopus",
+    "nom_fr_inat": "buse pattue",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "buse-variable": {
+    "nom": "Buse variable",
+    "taxon": 204472,
+    "nom_inat": "Buteo buteo",
+    "nom_fr_inat": "Buse variable",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "circaete-jean-le-blanc": {
+    "nom": "Circaète Jean-le-Blanc",
+    "taxon": 5242,
+    "nom_inat": "Circaetus gallicus",
+    "nom_fr_inat": "Circaète Jean-le-Blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "elanion-blanc": {
+    "nom": "Élanion blanc",
+    "taxon": 5275,
+    "nom_inat": "Elanus caeruleus",
+    "nom_fr_inat": "Élanion blanc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "epervier-a-pieds-courts": {
+    "nom": "Épervier à pieds courts",
+    "taxon": 1581937,
+    "nom_inat": "Tachyspiza brevipes",
+    "nom_fr_inat": "Épervier à pieds courts",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "epervier-d-europe": {
+    "nom": "Épervier d’Europe",
+    "taxon": 5106,
+    "nom_inat": "Accipiter nisus",
+    "nom_fr_inat": "Épervier d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-crecerelle": {
+    "nom": "Faucon crécerelle",
+    "taxon": 472766,
+    "nom_inat": "Falco tinnunculus",
+    "nom_fr_inat": "Faucon crécerelle",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-crecerellette": {
+    "nom": "Faucon crécerellette",
+    "taxon": 59845,
+    "nom_inat": "Falco naumanni",
+    "nom_fr_inat": "Faucon crécerellette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-d-eleonore": {
+    "nom": "Faucon d’Éléonore",
+    "taxon": 4671,
+    "nom_inat": "Falco eleonorae",
+    "nom_fr_inat": "Faucon d'Éléonore",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-emerillon": {
+    "nom": "Faucon émerillon",
+    "taxon": 4672,
+    "nom_inat": "Falco columbarius",
+    "nom_fr_inat": "Faucon émerillon",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-gerfaut": {
+    "nom": "Faucon gerfaut",
+    "taxon": 4657,
+    "nom_inat": "Falco rusticolus",
+    "nom_fr_inat": "faucon gerfaut",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-hobereau": {
+    "nom": "Faucon hobereau",
+    "taxon": 4643,
+    "nom_inat": "Falco subbuteo",
+    "nom_fr_inat": "Faucon hobereau",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-kobez": {
+    "nom": "Faucon kobez",
+    "taxon": 4641,
+    "nom_inat": "Falco vespertinus",
+    "nom_fr_inat": "Faucon kobez",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "faucon-lanier": {
+    "nom": "Faucon lanier",
+    "taxon": 4684,
+    "nom_inat": "Falco biarmicus",
+    "nom_fr_inat": "Faucon lanier",
+    "a_verifier": false,
+    "photos_exclues": [
+      342384122,
+      399233185,
+      344460230,
+      449323372,
+      605497247
+    ]
+  },
+  "faucon-pelerin": {
+    "nom": "Faucon pèlerin",
+    "taxon": 4647,
+    "nom_inat": "Falco peregrinus",
+    "nom_fr_inat": "Faucon pèlerin",
+    "a_verifier": false,
+    "photos_exclues": [
+      243839915
+    ]
+  },
+  "faucon-sacre": {
+    "nom": "Faucon sacre",
+    "taxon": 4691,
+    "nom_inat": "Falco cherrug",
+    "nom_fr_inat": "Faucon sacre",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "gypaete-barbu": {
+    "nom": "Gypaète barbu",
+    "taxon": 5379,
+    "nom_inat": "Gypaetus barbatus",
+    "nom_fr_inat": "Gypaète barbu",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "milan-noir": {
+    "nom": "Milan noir",
+    "taxon": 5268,
+    "nom_inat": "Milvus migrans",
+    "nom_fr_inat": "Milan noir",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "milan-royal": {
+    "nom": "Milan royal",
+    "taxon": 5267,
+    "nom_inat": "Milvus milvus",
+    "nom_fr_inat": "Milan royal",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pygargue-a-queue-blanche": {
+    "nom": "Pygargue à queue blanche",
+    "taxon": 5309,
+    "nom_inat": "Haliaeetus albicilla",
+    "nom_fr_inat": "Pygargue à queue blanche",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "vautour-fauve": {
+    "nom": "Vautour fauve",
+    "taxon": 5366,
+    "nom_inat": "Gyps fulvus",
+    "nom_fr_inat": "Vautour fauve",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "vautour-moine": {
+    "nom": "Vautour moine",
+    "taxon": 5382,
+    "nom_inat": "Aegypius monachus",
+    "nom_fr_inat": "Vautour moine",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "vautour-percnoptere": {
+    "nom": "Vautour percnoptère",
+    "taxon": 5361,
+    "nom_inat": "Neophron percnopterus",
+    "nom_fr_inat": "Percnoptère d'Égypte",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cheveche-d-athena": {
+    "nom": "Chevêche d’Athéna",
+    "taxon": 19998,
+    "nom_inat": "Athene noctua",
+    "nom_fr_inat": "Chevêche d'Athéna",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chevechette-d-europe": {
+    "nom": "Chevêchette d’Europe",
+    "taxon": 19848,
+    "nom_inat": "Glaucidium passerinum",
+    "nom_fr_inat": "Chevêchette d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chouette-de-l-oural": {
+    "nom": "Chouette de l’Oural",
+    "taxon": 19910,
+    "nom_inat": "Strix uralensis",
+    "nom_fr_inat": "Chouette de l'Oural",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chouette-de-tengmalm": {
+    "nom": "Chouette de Tengmalm",
+    "taxon": 20359,
+    "nom_inat": "Aegolius funereus",
+    "nom_fr_inat": "Nyctale de Tengmalm",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chouette-eperviere": {
+    "nom": "Chouette épervière",
+    "taxon": 20372,
+    "nom_inat": "Surnia ulula",
+    "nom_fr_inat": "chouette épervière",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chouette-hulotte": {
+    "nom": "Chouette hulotte",
+    "taxon": 19898,
+    "nom_inat": "Strix aluco",
+    "nom_fr_inat": "Chouette hulotte",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "chouette-lapone": {
+    "nom": "Chouette lapone",
+    "taxon": 19890,
+    "nom_inat": "Strix nebulosa",
+    "nom_fr_inat": "chouette lapone",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "effraie-des-clochers": {
+    "nom": "Effraie des clochers",
+    "taxon": 20445,
+    "nom_inat": "Tyto alba",
+    "nom_fr_inat": "Effraie des Clochers",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-duc-d-europe": {
+    "nom": "Grand-duc d’Europe",
+    "taxon": 20059,
+    "nom_inat": "Bubo bubo",
+    "nom_fr_inat": "Grand-duc d'Europe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "harfang-des-neiges": {
+    "nom": "Harfang des neiges",
+    "taxon": 144594,
+    "nom_inat": "Bubo scandiacus",
+    "nom_fr_inat": "Harfang des neiges",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "hibou-des-marais": {
+    "nom": "Hibou des marais",
+    "taxon": 20315,
+    "nom_inat": "Asio flammeus",
+    "nom_fr_inat": "Hibou des marais",
+    "a_verifier": false,
+    "photos_exclues": [
+      171589055,
+      183108934,
+      256614674
+    ]
+  },
+  "hibou-moyen-duc": {
+    "nom": "Hibou moyen-duc",
+    "taxon": 20307,
+    "nom_inat": "Asio otus",
+    "nom_fr_inat": "Hibou moyen-duc",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "petit-duc-scops": {
+    "nom": "Petit-duc scops",
+    "taxon": 20244,
+    "nom_inat": "Otus scops",
+    "nom_fr_inat": "Petit-duc scops",
+    "a_verifier": false,
+    "photos_exclues": [
+      673840623,
+      219925460
+    ]
+  },
+  "barbastelle-d-europe": {
+    "nom": "Barbastelle d’Europe",
+    "taxon": 40581,
+    "nom_inat": "Barbastella barbastellus",
+    "nom_fr_inat": "Barbastelle commune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-murin": {
+    "nom": "Grand murin",
+    "taxon": 40291,
+    "nom_inat": "Myotis myotis",
+    "nom_fr_inat": "Grand Murin",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grand-rhinolophe": {
+    "nom": "Grand rhinolophe",
+    "taxon": 40645,
+    "nom_inat": "Rhinolophus ferrumequinum",
+    "nom_fr_inat": "Grand rhinolophe",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "grande-noctule": {
+    "nom": "Grande noctule",
+    "taxon": 40576,
+    "nom_inat": "Nyctalus lasiopterus",
+    "nom_fr_inat": "Grande Noctule",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "minioptere-de-schreibers": {
+    "nom": "Minioptère de Schreibers",
+    "taxon": 57534,
+    "nom_inat": "Miniopterus schreibersii",
+    "nom_fr_inat": "Minioptère de Schreibers",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "molosse-de-cestoni": {
+    "nom": "Molosse de Cestoni",
+    "taxon": 41298,
+    "nom_inat": "Tadarida teniotis",
+    "nom_fr_inat": "Molosse de Cestoni",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-a-moustaches": {
+    "nom": "Murin à moustaches",
+    "taxon": 40314,
+    "nom_inat": "Myotis mystacinus",
+    "nom_fr_inat": "Murin à moustaches",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-a-oreilles-echancrees": {
+    "nom": "Murin à oreilles échancrées",
+    "taxon": 40281,
+    "nom_inat": "Myotis emarginatus",
+    "nom_fr_inat": "Murin à oreilles échancrées",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-cryptique": {
+    "nom": "Murin cryptique",
+    "taxon": 907291,
+    "nom_inat": "Myotis crypticus",
+    "nom_fr_inat": "Murin cryptique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-d-alcathoe": {
+    "nom": "Murin d’Alcathoé",
+    "taxon": 74692,
+    "nom_inat": "Myotis alcathoe",
+    "nom_fr_inat": "Murin d'Alcathoé",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-d-escalera": {
+    "nom": "Murin d’Escalera",
+    "taxon": 210401,
+    "nom_inat": "Myotis escalerai",
+    "nom_fr_inat": "Murin d'Escalera",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-bechstein": {
+    "nom": "Murin de Bechstein",
+    "taxon": 74697,
+    "nom_inat": "Myotis bechsteinii",
+    "nom_fr_inat": "Murin de Bechstein",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-brandt": {
+    "nom": "Murin de Brandt",
+    "taxon": 74699,
+    "nom_inat": "Myotis brandtii",
+    "nom_fr_inat": "Murin de Brandt",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-capaccini": {
+    "nom": "Murin de Capaccini",
+    "taxon": 40284,
+    "nom_inat": "Myotis capaccinii",
+    "nom_fr_inat": "Murin de Capaccini",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-corse": {
+    "nom": "Murin de Corse",
+    "taxon": 1553724,
+    "nom_inat": "Myotis nustrale",
+    "nom_fr_inat": "Murin de Corse",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-daubenton": {
+    "nom": "Murin de Daubenton",
+    "taxon": 424254,
+    "nom_inat": "Myotis daubentonii",
+    "nom_fr_inat": "Murin de Daubenton",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-de-natterer": {
+    "nom": "Murin de Natterer",
+    "taxon": 210400,
+    "nom_inat": "Myotis nattereri",
+    "nom_fr_inat": "Murin de Natterer",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "murin-des-marais": {
+    "nom": "Murin des marais",
+    "taxon": 40308,
+    "nom_inat": "Myotis dasycneme",
+    "nom_fr_inat": "Murin Des Marais",
+    "a_verifier": false,
+    "photos_exclues": [
+      290347223
+    ]
+  },
+  "murin-du-maghreb": {
+    "nom": "Murin du Maghreb",
+    "taxon": 74717,
+    "nom_inat": "Myotis punicus",
+    "nom_fr_inat": "Murin du Maghreb",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "noctule-commune": {
+    "nom": "Noctule commune",
+    "taxon": 40572,
+    "nom_inat": "Nyctalus noctula",
+    "nom_fr_inat": "Noctule Commune",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-orphee-occidentale": {
+    "nom": "Fauvette orphée occidentale",
+    "taxon": 1289480,
+    "nom_inat": "Curruca hortensis",
+    "nom_fr_inat": "Fauvette orphée",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "fauvette-orphee-orientale": {
+    "nom": "Fauvette orphée orientale",
+    "taxon": 1289479,
+    "nom_inat": "Curruca crassirostris",
+    "nom_fr_inat": "Fauvette orphéane",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "pigeon-biset-domestique": {
+    "nom": "Pigeon biset domestique",
+    "taxon": 122767,
+    "nom_inat": "Columba livia domestica",
+    "nom_fr_inat": "Pigeon biset domestique",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "cygne-de-bewick": {
+    "nom": "Cygne de Bewick",
+    "taxon": 196538,
+    "nom_inat": "Cygnus columbianus bewickii",
+    "nom_fr_inat": "Cygne de Bewick",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "mesange-nonnette": {
+    "nom": "Mésange nonnette",
+    "taxon": 144809,
+    "nom_inat": "Poecile palustris",
+    "nom_fr_inat": "Mésange nonnette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "bernache-nonnette": {
+    "nom": "Bernache nonnette",
+    "taxon": 7101,
+    "nom_inat": "Branta leucopsis",
+    "nom_fr_inat": "Bernache nonnette",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oie-des-moissons": {
+    "nom": "Oie des moissons",
+    "taxon": 7009,
+    "nom_inat": "Anser fabalis",
+    "nom_fr_inat": "oie des moissons",
+    "a_verifier": false,
+    "photos_exclues": []
+  }
+}

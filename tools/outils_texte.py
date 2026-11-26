@@ -31,6 +31,14 @@ def groupe_de(nom):
     return mot[:1].upper() + mot[1:]
 
 
+def lire_donnees(fichier):
+    """Relit la liste écrite par ecrire_donnees (ou une liste vide si le fichier n'existe pas)."""
+    if not fichier.is_file():
+        return []
+    texte = fichier.read_text(encoding="utf-8")
+    return json.loads(texte[texte.index("= [") + 2 : texte.rindex("]") + 1])
+
+
 def ecrire_donnees(fichier, cle, elements, script):
     """Écrit window.QUIZ_DONNEES[cle] = [...] avec un élément par ligne."""
     lignes = [json.dumps(e, ensure_ascii=False) for e in elements]

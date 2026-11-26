@@ -11,6 +11,8 @@
   const app = document.getElementById("app");
   const fil = document.getElementById("fil-ariane");
   const sourceQuiz = document.getElementById("source-quiz");
+  // Photos des espèces (data/photos-especes.js, venues d'iNaturalist), par id d'espèce.
+  const PHOTOS = new Map(((window.QUIZ_DONNEES || {}).photos || []).map((e) => [e.id, e.photos]));
   const MINIMUM_ESPECES = 2;
   // Étapes d'un quiz après la sélection, avec leur nom dans le fil d'Ariane.
   const ETAPES = { jeu: "Quiz", resume: "Résumé", revision: "Révision" };
@@ -88,6 +90,9 @@
       const sources = [...new Set(especesDu(quiz).map((e) => e.source).filter(Boolean))];
       texte = texte.replace("{sources}", sources.sort((a, b) => a.localeCompare(b, "fr")).join(", "));
     }
+    if (quiz && especesDu(quiz).some((e) => PHOTOS.has(e.id))) {
+      texte += " Photos : iNaturalist (auteur et licence sous chaque photo).";
+    }
     sourceQuiz.textContent = texte;
     sourceQuiz.hidden = !texte;
   }
@@ -156,6 +161,28 @@
       boutonActif = bouton;
       audio.play().catch(() => {});
     });
+  }
+
+  // Crédit d'une photo : obligatoire avec les licences Creative Commons.
+  function creditPhoto(photo) {
+    return `${photo.licence === "CC0" ? "" : "© "}${photo.auteur} (${photo.licence}), iNaturalist`;
+  }
+
+  // Les photos d'une espèce, chacune avec son crédit et un lien vers sa page iNaturalist.
+  function htmlPhotos(espece) {
+    const photos = (espece && PHOTOS.get(espece.id)) || [];
+    if (!photos.length) return "";
+    return `<div class="photos">${photos
+      .map(
+        (p) => `
+        <figure class="photo">
+          <a href="${echapper(p.lien)}" target="_blank" rel="noopener" title="Voir la photo sur iNaturalist">
+            <img src="${echapper(p.image)}" alt="Photo : ${echapper(espece.nom)}" loading="lazy">
+          </a>
+          <figcaption>${echapper(creditPhoto(p))}</figcaption>
+        </figure>`
+      )
+      .join("")}</div>`;
   }
 
   // ---------- Écran 1 : accueil ----------
@@ -776,6 +803,7 @@
       carte.querySelector("[data-retour]").innerHTML = question.correcte
         ? `<div class="alerte alerte--succes">${icone("cercleCoche")}<div><strong>Bonne réponse !</strong>C’est bien : ${nom}${precision}${meta}</div></div>`
         : `<div class="alerte alerte--erreur">${icone("cercleCroix")}<div><strong>Raté !</strong>C’était : ${nom}${meta}</div></div>`;
+      carte.querySelector("[data-retour]").insertAdjacentHTML("beforeend", htmlPhotos(question.espece));
       carte.querySelector("[data-actions]").innerHTML =
         `<button type="button" class="bouton bouton--grand" data-action="suivant">Question suivante ${icone("flecheDroite")}</button>`;
       carte.querySelector('[data-action="suivant"]').focus();
@@ -853,6 +881,15 @@
       return q.reponse !== null ? htmlReponse(quiz, q.reponse) : echapper(q.reponseTexte || "—");
     }
 
+    // Première photo de l'espèce, en vignette ; les crédits sont listés sous le tableau.
+    const photosAffichees = new Map();
+    function vignette(espece) {
+      const photo = espece && (PHOTOS.get(espece.id) || [])[0];
+      if (!photo) return "";
+      photosAffichees.set(espece.id, { espece, photo });
+      return `<a href="${echapper(photo.lien)}" target="_blank" rel="noopener" title="${echapper(creditPhoto(photo))}"><img class="recap-photo" src="${echapper(photo.image)}" alt="" loading="lazy"></a>`;
+    }
+
     const lignes = session.questions.map((q) => {
       const [bonne, enonce] = bonneReponse(q);
       return `
@@ -865,7 +902,7 @@
               ? `<a href="${echapper(q.espece.image)}" target="_blank" rel="noopener"><img class="recap-vignette" src="${echapper(q.espece.image)}" alt="Image de la question ${q.numero}"></a>`
               : "<span></span>"
         }
-        <span>${bonne}${enonce ? `<small class="recap-definition">${echapper(enonce)}</small>` : ""}</span>
+        <span class="recap-bonne">${vignette(q.espece)}<span>${bonne}${enonce ? `<small class="recap-definition">${echapper(enonce)}</small>` : ""}</span></span>
         <span${q.correcte ? "" : ' class="recap-reponse--fausse"'}>${taReponse(q)}</span>
         <span class="recap-icone recap-icone--${q.correcte ? "juste" : "fausse"}" role="img" aria-label="${q.correcte ? "Juste" : "Faux"}">${icone(q.correcte ? "cercleCoche" : "cercleCroix")}</span>
       </li>`;
@@ -891,6 +928,16 @@
               <li class="recap-ligne recap-entete" aria-hidden="true"><span>N°</span><span></span><span>Bonne réponse</span><span>Ta réponse</span><span></span></li>
               ${lignes.join("")}
             </ol>`
+          : ""
+      }
+      ${
+        photosAffichees.size
+          ? `<details class="credits">
+              <summary>Crédits des photos</summary>
+              <ul>${[...photosAffichees.values()]
+                .map(({ espece, photo }) => `<li>${echapper(espece.nom)} : <a href="${echapper(photo.lien)}" target="_blank" rel="noopener">${echapper(creditPhoto(photo))}</a></li>`)
+                .join("")}</ul>
+            </details>`
           : ""
       }`);
 
@@ -977,6 +1024,7 @@
             <div class="revision-face revision-verso" aria-hidden="true">
               <span class="revision-etiquette">Réponse</span>
               ${verso}
+              ${htmlPhotos(espece)}
             </div>
           </div>
         </div>
@@ -1032,7 +1080,7 @@
       if (action === "remettre") revision.remettre();
       if (action) return afficherCarte();
       // Le lecteur du chant se manipule sans retourner la carte.
-      if (e.target.closest(".lecteur")) return;
+      if (e.target.closest(".lecteur, a")) return; // ni les liens des photos
       if (e.target.closest("[data-carte]")) retourner();
     });
 

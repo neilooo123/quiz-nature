@@ -88,6 +88,23 @@ puis ouvrir http://localhost:8000.
 
 3. Publier comme pour les chants.
 
+## Photos des espèces (iNaturalist)
+
+Chaque oiseau et chaque chiroptère a 2 photos venues d'[iNaturalist](https://www.inaturalist.org/), sous licence
+CC0, CC BY ou CC BY-NC. L'auteur et la licence sont affichés sous chaque photo (obligatoire).
+
+1. Lancer le script, qui retrouve chaque espèce sur iNaturalist, choisit les photos et les réduit dans `media/photos/` :
+
+   ```bash
+   python tools/generer-photos.py
+   ```
+
+   Il ne traite que ce qui manque (nouvelles espèces) ; `--refaire` re-télécharge tout.
+2. Pour corriger une espèce mal reconnue ou écarter une photo, modifier `tools/photos-taxons.json`
+   (« taxon » : numéro de l'espèce sur iNaturalist ; « photos_exclues » : numéro de la photo, à la fin de son lien),
+   puis relancer le script.
+3. Publier comme pour les chants.
+
 ## Ajouter un quiz
 
 - Décrire le quiz dans `js/catalogue.js` (taxon, nom, type, fichier de données).
@@ -107,4 +124,5 @@ puis ouvrir http://localhost:8000.
 | `tools/generer-chants.py` | Préparation des sons et des données |
 | `tools/generer-cartes-chiros.py` | Recadrage des cartes de répartition des chiroptères |
 | `tools/generer-fiches-chiros.py` | Fiches des chiroptères (`Leschirosformes.ods` → `data/chiropteres-fiches.js`) |
+| `tools/generer-photos.py` | Photos des espèces depuis iNaturalist (`data/photos-especes.js`) |
 | `tools/generer-vocabulaire.py` | Préparation du vocabulaire (`data/vocabulaire.tsv` → `data/vocabulaire.js`) |
