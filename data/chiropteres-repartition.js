@@ -17,5 +17,9 @@ window.QUIZ_DONNEES["chiropteres-repartition"] = [
   {"id": "murin-de-corse", "nom": "Murin de Corse", "groupe": "Murin", "image": "media/chiropteres/repartition/d0d1854105.png"},
   {"id": "murin-des-marais", "nom": "Murin des marais", "groupe": "Murin", "image": "media/chiropteres/repartition/63cac9f499.png"},
   {"id": "murin-du-maghreb", "nom": "Murin du Maghreb", "groupe": "Murin", "image": "media/chiropteres/repartition/d30190da54.png"},
-  {"id": "noctule-commune", "nom": "Noctule commune", "groupe": "Noctule", "image": "media/chiropteres/repartition/c35cfcc88c.png"}
+  {"id": "noctule-commune", "nom": "Noctule commune", "groupe": "Noctule", "image": "media/chiropteres/repartition/c35cfcc88c.png"},
+  {"id": "noctule-de-leisler", "nom": "Noctule de Leisler", "groupe": "Noctule", "image": "media/chiropteres/repartition/564e77cadd.png"},
+  {"id": "oreillard-gris", "nom": "Oreillard gris", "groupe": "Oreillard", "image": "media/chiropteres/repartition/6846dec726.png"},
+  {"id": "oreillard-montagnard", "nom": "Oreillard montagnard", "groupe": "Oreillard", "image": "media/chiropteres/repartition/90ab3a764d.png"},
+  {"id": "oreillard-roux", "nom": "Oreillard roux", "groupe": "Oreillard", "image": "media/chiropteres/repartition/dbd40ca3c2.png"}
 ];

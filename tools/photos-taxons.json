@@ -3033,5 +3033,43 @@
     "nom_fr_inat": "oie des moissons",
     "a_verifier": false,
     "photos_exclues": []
+  },
+  "noctule-de-leisler": {
+    "nom": "Noctule de Leisler",
+    "taxon": 40573,
+    "nom_inat": "Nyctalus leisleri",
+    "nom_fr_inat": "Noctule de Leisler",
+    "a_verifier": false,
+    "photos_exclues": []
+  },
+  "oreillard-gris": {
+    "nom": "Oreillard gris",
+    "taxon": 40415,
+    "nom_inat": "Plecotus austriacus",
+    "nom_fr_inat": "Oreillard Gris",
+    "a_verifier": false,
+    "photos_exclues": [
+      610412912
+    ]
+  },
+  "oreillard-montagnard": {
+    "nom": "Oreillard montagnard",
+    "taxon": 74927,
+    "nom_inat": "Plecotus macrobullaris",
+    "nom_fr_inat": "Oreillard montagnard",
+    "a_verifier": false,
+    "photos_exclues": [
+      67184678
+    ]
+  },
+  "oreillard-roux": {
+    "nom": "Oreillard roux",
+    "taxon": 40416,
+    "nom_inat": "Plecotus auritus",
+    "nom_fr_inat": "Oreillard roux",
+    "a_verifier": false,
+    "photos_exclues": [
+      31091465
+    ]
   }
 }

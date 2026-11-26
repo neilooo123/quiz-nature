@@ -43,6 +43,10 @@ CORRECTIONS_LATIN = {
     "Myots dasycneme": "Myotis dasycneme",
     "Myotis nustral": "Myotis nustrale",
 }
+# Nom affiché -> nom latin, quand le tableau ne donne que le genre (« Myotis »).
+LATIN_INCOMPLET = {
+    "Murin d’Alcathoé": "Myotis alcathoe",
+}
 
 ODS = "{urn:oasis:names:tc:opendocument:xmlns:table:1.0}"
 TEXTE = "{urn:oasis:names:tc:opendocument:xmlns:text:1.0}"
@@ -100,6 +104,11 @@ def main():
             continue
         nom = CORRECTIONS_NOMS.get(valeurs["nom"], valeurs["nom"])
         latin = CORRECTIONS_LATIN.get(valeurs["latin"], valeurs["latin"])
+        if " " not in latin:
+            if nom not in LATIN_INCOMPLET:
+                print(f"  ignoré (nom latin incomplet : {latin}) : {nom}")
+                continue
+            latin = LATIN_INCOMPLET[nom]
         latin = latin[:1].upper() + latin[1:].lower()
         especes.append(
             {

@@ -20,5 +20,9 @@ window.QUIZ_DONNEES["chiropteres-fiches"] = [
   {"id": "murin-de-natterer", "nom": "Murin de Natterer", "groupe": "Murin", "latin": "Myotis nattereri", "famille": "Vespertilionidés", "envergure": "250 à 300"},
   {"id": "murin-des-marais", "nom": "Murin des marais", "groupe": "Murin", "latin": "Myotis dasycneme", "famille": "Vespertilionidés", "envergure": "280 à 320"},
   {"id": "murin-du-maghreb", "nom": "Murin du Maghreb", "groupe": "Murin", "latin": "Myotis punicus", "famille": "Vespertilionidés", "envergure": "350 à 400"},
-  {"id": "noctule-commune", "nom": "Noctule commune", "groupe": "Noctule", "latin": "Nyctalus noctula", "famille": "Vespertilionidés", "envergure": "320 à 450"}
+  {"id": "noctule-commune", "nom": "Noctule commune", "groupe": "Noctule", "latin": "Nyctalus noctula", "famille": "Vespertilionidés", "envergure": "320 à 450"},
+  {"id": "noctule-de-leisler", "nom": "Noctule de Leisler", "groupe": "Noctule", "latin": "Nyctalus leisleri", "famille": "Vespertilionidés", "envergure": "260 à 340"},
+  {"id": "oreillard-gris", "nom": "Oreillard gris", "groupe": "Oreillard", "latin": "Plecotus austriacus", "famille": "Vespertilionidés", "envergure": "240 à 300"},
+  {"id": "oreillard-montagnard", "nom": "Oreillard montagnard", "groupe": "Oreillard", "latin": "Plecotus macrobullaris", "famille": "Vespertilionidés", "envergure": "240 à 300"},
+  {"id": "oreillard-roux", "nom": "Oreillard roux", "groupe": "Oreillard", "latin": "Plecotus auritus", "famille": "Vespertilionidés", "envergure": "245 à 300"}
 ];
