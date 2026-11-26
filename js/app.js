@@ -7,13 +7,16 @@
 //   #/<taxon>[/<groupe>…]/<quiz>/resume      résumé
 
 (function () {
-  const { icone, normaliser, echapper, formaterDuree, stockage } = window.Outils;
+  const { icone, normaliser, echapper, formaterDuree, auHasard, stockage } = window.Outils;
   const app = document.getElementById("app");
   const fil = document.getElementById("fil-ariane");
   const sourceQuiz = document.getElementById("source-quiz");
   const MINIMUM_ESPECES = 2;
+  // Étapes d'un quiz après la sélection, avec leur nom dans le fil d'Ariane.
+  const ETAPES = { jeu: "Quiz", resume: "Résumé", revision: "Révision" };
 
   let session = null; // SessionQuiz en cours, ou terminée pour le résumé
+  let revision = null; // PaquetRevision des cartes de révision en cours
   let nettoyages = []; // appelées en quittant l'écran (arrêt des sons…)
 
   document.querySelectorAll("[data-icone]").forEach((el) => (el.innerHTML = icone(el.dataset.icone)));
@@ -39,7 +42,7 @@
     const dernier = noeuds[noeuds.length - 1];
     const quiz = dernier && (dernier.quiz || []).find((q) => q.id === parties[i]);
     if (quiz) i++;
-    const etape = quiz && ["jeu", "resume"].includes(parties[i]) ? parties[i++] : undefined;
+    const etape = quiz && Object.keys(ETAPES).includes(parties[i]) ? parties[i++] : undefined;
     return { noeuds, quiz, etape, reconnue: i === parties.length };
   }
 
@@ -65,11 +68,13 @@
       return location.replace(chemin(...base));
     }
     if (etape === "resume" && (!session || session.quiz !== quiz)) return location.replace(chemin(...base));
+    if (etape === "revision" && (!revision || revision.quiz !== quiz)) return location.replace(chemin(...base));
 
     if (!noeuds.length) ecranAccueil();
     else if (!quiz) ecranNoeud(noeuds[noeuds.length - 1], base);
     else if (etape === "jeu") ecranJeu(base, quiz);
     else if (etape === "resume") ecranResume(base, quiz);
+    else if (etape === "revision") ecranRevision(base, quiz);
     else ecranSelection(base, quiz);
 
     afficherFil(noeuds, quiz, etape);
@@ -116,7 +121,7 @@
     if (quiz) {
       elements.push(etape ? lienFil(chemin(...ids, quiz.id), quiz.nom) : courantFil(quiz.nom));
     }
-    if (etape) elements.push(courantFil(etape === "jeu" ? "Quiz" : "Résumé"));
+    if (etape) elements.push(courantFil(ETAPES[etape]));
     fil.innerHTML = elements.join("");
   }
 
@@ -331,7 +336,10 @@
             <span data-compteur></span>
             <small data-aide></small>
           </div>
-          <button type="button" class="bouton bouton--grand" data-action="commencer">Commencer ${icone("flecheDroite")}</button>
+          <div class="barre-bas-boutons">
+            <button type="button" class="bouton bouton--contour bouton--grand" data-action="reviser">${icone("cartes")} Réviser</button>
+            <button type="button" class="bouton bouton--grand" data-action="commencer">Commencer ${icone("flecheDroite")}</button>
+          </div>
         </div>
       </div>`);
 
@@ -382,6 +390,7 @@
       ecran.querySelector("[data-aide]").textContent =
         nb < MINIMUM_ESPECES ? `Coche au moins ${MINIMUM_ESPECES} ${L.pluriel} pour commencer.` : "";
       boutonCommencer.disabled = nb < MINIMUM_ESPECES;
+      ecran.querySelector('[data-action="reviser"]').disabled = nb === 0;
       stockage.ecrire(cleStockage, [...selection]);
     }
 
@@ -453,6 +462,10 @@
           toutes: especes,
         });
         location.hash = chemin(...base, "jeu");
+      }
+      if (action === "reviser") {
+        revision = new window.PaquetRevision(quiz, especes.filter((x) => selection.has(x.id)));
+        location.hash = chemin(...base, "revision");
       }
     });
 
@@ -891,6 +904,145 @@
       }
       if (action === "modifier") location.hash = chemin(...base);
     });
+  }
+
+  // ---------- Écran 6 : cartes de révision ----------
+
+  // Recto (ce que montre la question du quiz) et verso (la réponse) d'une carte.
+  function facesRevision(quiz, espece) {
+    const titre = (html) => `<span class="revision-titre">${html}</span>`;
+    const rappel = (texte) => `<span class="revision-rappel">${echapper(texte)}</span>`;
+    if (quiz.type === "audio-saisie") {
+      return { recto: "<div data-lecteur-revision></div>", verso: titre(echapper(espece.nom)) };
+    }
+    if (quiz.type === "image-qcm") {
+      return {
+        recto: `<img class="revision-image" src="${echapper(espece.image)}" alt="${echapper(quiz.libelles.image)}">`,
+        verso: titre(echapper(espece.nom)),
+      };
+    }
+    if (quiz.type === "vocabulaire") {
+      return {
+        recto: titre(echapper(espece.nom)),
+        verso: `${rappel(espece.nom)}<p class="revision-definition">${echapper(espece.definition)}</p>`,
+      };
+    }
+    return {
+      recto: (quiz.afficher || ["nom"])
+        .map((champ) => `<span class="fiche-${champ}">${echapper(espece[champ])}</span>`)
+        .join(""),
+      verso: `${rappel(espece.nom)}${titre(htmlReponse(quiz, espece[quiz.champ]))}`,
+    };
+  }
+
+  function ecranRevision(base, quiz) {
+    const total = revision.especes.length;
+    const ecran = afficher(
+      `
+      <div class="jeu-entete">
+        <div class="jeu-compteurs">
+          <span class="numero">Révision</span>
+          <span class="badge badge--accent" data-compte-revision></span>
+        </div>
+        <a class="bouton bouton--contour bouton--petit" href="${chemin(...base)}">Terminer la révision</a>
+      </div>
+      <div class="revision-zone${quiz.type === "image-qcm" ? " revision-zone--large" : ""}" data-revision></div>`,
+      { focusTitre: false }
+    );
+    const zone = ecran.querySelector("[data-revision]");
+    let lecteur = null;
+
+    function arreterSon() {
+      if (lecteur) lecteur.arreter();
+      lecteur = null;
+    }
+    nettoyages.push(arreterSon);
+
+    function afficherCarte() {
+      arreterSon();
+      const espece = revision.courante;
+      const nbConnues = revision.nbConnues;
+      ecran.querySelector("[data-compte-revision]").textContent =
+        `À revoir : ${revision.pile.length} · Connues : ${nbConnues} / ${total}`;
+      if (!espece) return afficherFin();
+
+      const { recto, verso } = facesRevision(quiz, espece);
+      zone.innerHTML = `
+        <div class="revision-carte" data-carte role="button" tabindex="0" aria-label="Retourner la carte">
+          <div class="revision-interieur">
+            <div class="revision-face revision-recto">
+              <span class="revision-etiquette">${echapper(quiz.libelles.revision || quiz.libelles.question)}</span>
+              ${recto}
+            </div>
+            <div class="revision-face revision-verso" aria-hidden="true">
+              <span class="revision-etiquette">Réponse</span>
+              ${verso}
+            </div>
+          </div>
+        </div>
+        <p class="revision-aide">Touche la carte pour la retourner.</p>
+        <div class="actions revision-actions" data-actions-revision hidden>
+          <button type="button" class="bouton bouton--contour bouton--grand" data-action="a-revoir">${icone("rejouer")} Encore en révision</button>
+          <button type="button" class="bouton bouton--grand" data-action="connue">${icone("coche")} Je connais</button>
+        </div>
+        ${
+          nbConnues
+            ? `<div class="revision-remettre">
+                <button type="button" class="bouton bouton--fantome bouton--petit" data-action="remettre">
+                  Remettre ${nbConnues > 1 ? `les ${nbConnues} cartes connues` : "la carte connue"} dans le paquet
+                </button>
+              </div>`
+            : ""
+        }`;
+
+      if (quiz.type === "audio-saisie") {
+        lecteur = creerLecteur(auHasard(espece.sons));
+        zone.querySelector("[data-lecteur-revision]").replaceWith(lecteur.element);
+        lecteur.lire();
+      }
+      zone.querySelector("[data-carte]").focus({ preventScroll: true });
+    }
+
+    function retourner() {
+      const carte = zone.querySelector("[data-carte]");
+      const retournee = carte.classList.toggle("revision-carte--retournee");
+      carte.querySelector(".revision-recto").setAttribute("aria-hidden", String(retournee));
+      carte.querySelector(".revision-verso").setAttribute("aria-hidden", String(!retournee));
+      zone.querySelector("[data-actions-revision]").hidden = false;
+    }
+
+    function afficherFin() {
+      zone.innerHTML = `
+        <div class="carte-jeu revision-fin">
+          <span class="revision-fin-icone">${icone("cercleCoche")}</span>
+          <h1 tabindex="-1">Bravo !</h1>
+          <p>Tu connais ${total > 1 ? `les ${total} cartes` : "la carte"} de ta sélection.</p>
+          <div class="actions">
+            <button type="button" class="bouton" data-action="remettre">${icone("rejouer")} Remettre toutes les cartes</button>
+            <a class="bouton bouton--contour" href="${chemin(...base)}">Retour à la sélection</a>
+          </div>
+        </div>`;
+      zone.querySelector("h1").focus({ preventScroll: true });
+    }
+
+    zone.addEventListener("click", (e) => {
+      const action = e.target.closest("[data-action]")?.dataset.action;
+      if (action === "connue") revision.connue();
+      if (action === "a-revoir") revision.aRevoir();
+      if (action === "remettre") revision.remettre();
+      if (action) return afficherCarte();
+      // Le lecteur du chant se manipule sans retourner la carte.
+      if (e.target.closest(".lecteur")) return;
+      if (e.target.closest("[data-carte]")) retourner();
+    });
+
+    zone.addEventListener("keydown", (e) => {
+      if (!e.target.matches("[data-carte]") || (e.key !== "Enter" && e.key !== " ")) return;
+      e.preventDefault();
+      retourner();
+    });
+
+    afficherCarte();
   }
 
   window.addEventListener("hashchange", rendre);

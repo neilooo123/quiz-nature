@@ -13,6 +13,10 @@ sans installation ni outil de compilation. Elle est hébergée sur GitHub Pages.
 4. Répondre (liste, propositions ou réponse à écrire) : vert si c'est juste, rouge sinon.
 5. « Mettre fin au quiz » affiche le résumé des questions et le score.
 
+Depuis l'écran de sélection, « Réviser » ouvre des cartes de révision sur les espèces cochées : on retourne
+la carte pour voir la réponse, puis « Je connais » (la carte est retirée, mémorisé dans le navigateur) ou
+« Encore en révision » (elle revient en fin de paquet).
+
 ## Tester sur son ordinateur
 
 Double-cliquer sur `index.html` suffit. Avec Python, on peut aussi lancer un petit serveur :

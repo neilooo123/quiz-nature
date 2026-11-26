@@ -78,6 +78,7 @@ window.CATALOGUE = [
           singulier: "mot",
           pluriel: "mots",
           question: "Quel est ce mot ?",
+          revision: "Que veut dire ce mot ?", // recto des cartes de révision (sinon : « question »)
           saisie: "Écris le mot…",
         },
       },

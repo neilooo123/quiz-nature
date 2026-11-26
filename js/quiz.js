@@ -1,8 +1,8 @@
-// Moteur de quiz : tirage des questions, réponses et score.
+// Moteur de quiz : tirage des questions, réponses et score, et paquets de cartes de révision.
 // Indépendant de l'affichage pour servir à tous les quiz (sons, vocabulaire…).
 
 (function () {
-  const { melanger, auHasard, normaliser, distanceEdition } = window.Outils;
+  const { melanger, auHasard, normaliser, distanceEdition, stockage } = window.Outils;
   const NB_CHOIX = 4;
   // Écart minimal (somme des écarts des deux bornes) entre deux plages proposées ensemble,
   // pour qu'une seule soit clairement la bonne (pas 245–300 contre 250–300).
@@ -208,5 +208,49 @@
     }
   }
 
+  // Paquet de cartes de révision : « Je connais » retire la carte (mémorisé dans le
+  // navigateur, par quiz), « Encore en révision » la remet en fin de paquet.
+  class PaquetRevision {
+    constructor(quiz, especes) {
+      this.quiz = quiz;
+      this.especes = especes;
+      this.cle = "quiz-nature:connues:" + quiz.id;
+      this.connues = new Set(stockage.lire(this.cle, []));
+      this.rebattre();
+    }
+
+    // Paquet mélangé des cartes pas encore connues.
+    rebattre() {
+      this.pile = melanger(this.especes.filter((e) => !this.connues.has(e.id)));
+    }
+
+    get courante() {
+      return this.pile[0] || null;
+    }
+
+    get nbConnues() {
+      return this.especes.filter((e) => this.connues.has(e.id)).length;
+    }
+
+    connue() {
+      const espece = this.pile.shift();
+      if (!espece) return;
+      this.connues.add(espece.id);
+      stockage.ecrire(this.cle, [...this.connues]);
+    }
+
+    aRevoir() {
+      if (this.pile.length) this.pile.push(this.pile.shift());
+    }
+
+    // Remet dans le paquet les cartes connues de la sélection (les autres restent connues).
+    remettre() {
+      this.especes.forEach((e) => this.connues.delete(e.id));
+      stockage.ecrire(this.cle, [...this.connues]);
+      this.rebattre();
+    }
+  }
+
   window.SessionQuiz = SessionQuiz;
+  window.PaquetRevision = PaquetRevision;
 })();
